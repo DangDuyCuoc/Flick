@@ -63,8 +63,8 @@
   "appRouterDiagnosticsHint": "[DỊCH] Copy device, app and stream details—no audio or track information. The last session is kept only while Flick’s process is running. Review the report before sharing.",
   "appRouterDiagnosticsEmpty": "[DỊCH] Start a routing session to collect diagnostics. Copying never starts playback or capture.",
   "appRouterDiagnosticsCurrent": "[DỊCH] Current session",
-  "appRouterDiagnosticsLast": "Last session",
-  "appRouterDiagnosticsSummary": "{seconds} s · Underruns: {underruns} · Dropped samples: {dropped}",
+  "appRouterDiagnosticsLast": "[DỊCH] Last session",
+  "appRouterDiagnosticsSummary": "[DỊCH] {seconds} s · Underruns: {underruns} · Dropped samples: {dropped}",
   "@appRouterDiagnosticsSummary": {
     "placeholders": {
       "seconds": {
@@ -78,76 +78,76 @@
       }
     }
   },
-  "appRouterCopyDiagnostics": "Copy diagnostics",
-  "appRouterDiagnosticsCopied": "App Router diagnostics copied",
-  "lockScreenVisualizerTitle": "Lock-screen visualizer",
-  "lockScreenVisualizerDescription": "Show only a smooth, full-screen visualizer on pure black over the lock screen. AOD-style, not system AOD. Your device stays locked. Does not open automatically.",
-  "lockScreenVisualizerOpen": "Open visualizer screen",
-  "lockScreenVisualizerInstructions": "Open here, then lock and wake your phone. Uses your visualizer style, colors, frequency and movement. Tap or use Back to close. Normal screen timeout still applies; no animation on system AOD.",
-  "lockScreenVisualizerHint": "Tap or use Back to close. Your device stays locked. This view does not animate on system AOD.",
-  "lockScreenVisualizerNoTrack": "Play a song in Flick to see its spectrum.",
-  "lockScreenVisualizerPaused": "Playback paused",
-  "lockScreenVisualizerOpenFailed": "Could not open. Keep Flick unlocked, use Standard or Flick Audio Engine PCM, and allow microphone access if requested.",
-  "lockScreenVisualizerSimulatedTitle": "Simulated AOD (experimental)",
-  "lockScreenVisualizerSimulatedDescription": "Wakes the display when you lock it while a song is playing and shows the same visualizer. This is not the system AOD: the screen stays on, uses more battery, and needs Display over other apps. Stops after 30 minutes or on low battery.",
-  "lockScreenVisualizerSimulatedPermission": "Allow Display over other apps in system settings to use Simulated AOD.",
-  "tourCore": "Find & play music",
-  "tourLibrary": "Library tools",
-  "tourPlayer": "Player & queue",
-  "tourAppearance": "Make Flick yours",
-  "tourAudio": "Audio & output",
-  "tourGuides": "Explore guides",
-  "tourPickerBody": "Choose a short guide. Try the real controls, or continue at your own pace.",
-  "tourWelcomeTitle": "Your music, one step away",
-  "tourWelcomeBody": "Find a song, play it, and meet your player. You can use the real controls, continue without trying them, or leave at any time.",
-  "tourAddBody": "Choose a music folder to scan just that folder. You can cancel the picker or continue without adding anything. Songs and player controls will be here when your library is ready.",
-  "tourSearchBody": "Type a song or artist into the highlighted search field. Search lives in its own tab when you add it to your navigation. Continue if you would rather browse.",
-  "tourPlayTitle": "Pick something to play",
-  "tourPlayBody": "Tap a song you want to hear. The guide moves on when playback starts. Nothing starts automatically; if music is unavailable or playback fails, you can still continue.",
-  "tourMiniBody": "The mini player follows your music. Tap it to open the full player, or use Open player below. A song must be loaded first; you can continue without one.",
-  "tourFullBody": "Use the player to pause, skip, and seek. Queue, lyrics, and other actions depend on your chosen layout. The guide will not change your volume, queue, or audio settings.",
-  "tourFinishTitle": "Take it from here",
-  "tourFinishBody": "Done closes this guide. Explore another guide whenever you like, or find them again in Settings → App info → Interactive Tutorial.",
-  "tourSortBody": "Open the highlighted sort control to explore sorting and filters. Opening it is enough for this guide; no need to change your library view.",
-  "tourActionsBody": "Long-press a song for its actions, including Play next, queue, and song information. Opening the menu does not change your queue. Continue if there are no songs yet.",
-  "tourPlaylistsBody": "Find Playlists in the library menu or your customized navigation. Use a song’s actions to add it to a playlist. Read the playlist guide for the full workflow.",
-  "tourQueueBody": "Open Queue from the full player to see upcoming songs. Its button depends on your layout. You can look without reordering or removing anything.",
-  "tourLyricsBody": "Open Lyrics in the full player if your layout includes it. Lyrics are not available for every song. Continue or read the manual if the control or lyrics are unavailable.",
-  "tourNavBody": "Long-press the navigation bar to customize it, or open Navigation settings below. Choose your own tabs and order; this guide never changes them for you.",
-  "tourPlayerLayoutTitle": "A player that fits you",
-  "tourLayoutBody": "Explore Player layout to choose how your player looks and which actions it shows. Changes are optional and yours to make.",
-  "tourOutputTitle": "Know your output",
-  "tourOutputBody": "Audio settings show the available output paths. USB DAC and device hi-res support depend on connected hardware. This guide does not enable a mode or promise bit-perfect output; check the player’s output indicator.",
-  "tourDspTitle": "Shape sound deliberately",
-  "tourDspBody": "The equalizer and other DSP tools are optional. Processing changes the signal and is bypassed in bit-perfect mode. Explore the controls without enabling anything, and adjust to taste.",
-  "tourNotNow": "Not now",
-  "tourEnd": "End tour",
-  "tourStart": "Start tour",
-  "tourContinue": "Continue",
-  "tourUseCurrent": "Use the current song",
-  "tourReadMore": "Read this in the manual",
-  "tourOpenNavigation": "Open Navigation settings",
-  "tourOpenLayout": "Open Player layout",
-  "tourOpenAudio": "Open Audio settings",
-  "tourActionConfirmed": "Got it. On to the next step.",
-  "tourUnavailable": "Control not visible? You can continue, or use the manual below.",
-  "onboardingShowMeAround": "Show me around",
-  "onboardingStartListening": "Start listening",
-  "onboardingExplore": "Explore Flick",
-  "musicImportChooseFolder": "Choose music folder",
-  "musicImportChooseAnother": "Choose another folder",
-  "musicImportPrivacy": "Flick can find music through Android's media library, or scan folders you choose. Manage sources later in Settings.",
-  "musicImportPicking": "Choose a folder in the system picker. You can cancel and come back later.",
-  "musicImportScanning": "Scanning your music. You can keep exploring while it runs.",
-  "musicImportStopping": "Stopping the scan…",
-  "musicImportEmpty": "No supported music found. Try another source or folder.",
-  "musicImportCancelled": "Import cancelled. Any songs already imported stay in your library. Try again whenever you like.",
-  "musicImportUnavailable": "This folder is unavailable. Reconnect the storage and retry, or choose the folder again to restore access.",
-  "musicImportFailed": "Could not import this folder. Check that it is accessible, then retry or choose another folder.",
-  "musicImportOverlapping": "This folder overlaps one already in your library. Choose a different folder, or rescan the existing one in Settings.",
-  "musicImportBusy": "Another library task is running. Wait for it to finish or stop it before importing.",
-  "musicImportInterrupted": "The last import was interrupted. Retry to scan this folder again, or choose another folder.",
-  "musicImportLibraryCount": "{count, plural, =0{No songs in your library yet.} one{1 song in your library.} other{{count} songs in your library.}}",
+  "appRouterCopyDiagnostics": "[DỊCH] Copy diagnostics",
+  "appRouterDiagnosticsCopied": "[DỊCH] App Router diagnostics copied",
+  "lockScreenVisualizerTitle": "[DỊCH] Lock-screen visualizer",
+  "lockScreenVisualizerDescription": "[DỊCH] Show only a smooth, full-screen visualizer on pure black over the lock screen. AOD-style, not system AOD. Your device stays locked. Does not open automatically.",
+  "lockScreenVisualizerOpen": "[DỊCH] Open visualizer screen",
+  "lockScreenVisualizerInstructions": "[DỊCH] Open here, then lock and wake your phone. Uses your visualizer style, colors, frequency and movement. Tap or use Back to close. Normal screen timeout still applies; no animation on system AOD.",
+  "lockScreenVisualizerHint": "[DỊCH] Tap or use Back to close. Your device stays locked. This view does not animate on system AOD.",
+  "lockScreenVisualizerNoTrack": "[DỊCH] Play a song in Flick to see its spectrum.",
+  "lockScreenVisualizerPaused": "[DỊCH] Playback paused",
+  "lockScreenVisualizerOpenFailed": "[DỊCH] Could not open. Keep Flick unlocked, use Standard or Flick Audio Engine PCM, and allow microphone access if requested.",
+  "lockScreenVisualizerSimulatedTitle": "[DỊCH] Simulated AOD (experimental)",
+  "lockScreenVisualizerSimulatedDescription": "[DỊCH] Wakes the display when you lock it while a song is playing and shows the same visualizer. This is not the system AOD: the screen stays on, uses more battery, and needs Display over other apps. Stops after 30 minutes or on low battery.",
+  "lockScreenVisualizerSimulatedPermission": "[DỊCH] Allow Display over other apps in system settings to use Simulated AOD.",
+  "tourCore": "[DỊCH] Find & play music",
+  "tourLibrary": "[DỊCH] Library tools",
+  "tourPlayer": "[DỊCH] Player & queue",
+  "tourAppearance": "[DỊCH] Make Flick yours",
+  "tourAudio": "[DỊCH] Audio & output",
+  "tourGuides": "[DỊCH] Explore guides",
+  "tourPickerBody": "[DỊCH] Choose a short guide. Try the real controls, or continue at your own pace.",
+  "tourWelcomeTitle": "[DỊCH] Your music, one step away",
+  "tourWelcomeBody": "[DỊCH] Find a song, play it, and meet your player. You can use the real controls, continue without trying them, or leave at any time.",
+  "tourAddBody": "[DỊCH] Choose a music folder to scan just that folder. You can cancel the picker or continue without adding anything. Songs and player controls will be here when your library is ready.",
+  "tourSearchBody": "[DỊCH] Type a song or artist into the highlighted search field. Search lives in its own tab when you add it to your navigation. Continue if you would rather browse.",
+  "tourPlayTitle": "[DỊCH] Pick something to play",
+  "tourPlayBody": "[DỊCH] Tap a song you want to hear. The guide moves on when playback starts. Nothing starts automatically; if music is unavailable or playback fails, you can still continue.",
+  "tourMiniBody": "[DỊCH] The mini player follows your music. Tap it to open the full player, or use Open player below. A song must be loaded first; you can continue without one.",
+  "tourFullBody": "[DỊCH] Use the player to pause, skip, and seek. Queue, lyrics, and other actions depend on your chosen layout. The guide will not change your volume, queue, or audio settings.",
+  "tourFinishTitle": "[DỊCH] Take it from here",
+  "tourFinishBody": "[DỊCH] Done closes this guide. Explore another guide whenever you like, or find them again in Settings → App info → Interactive Tutorial.",
+  "tourSortBody": "[DỊCH] Open the highlighted sort control to explore sorting and filters. Opening it is enough for this guide; no need to change your library view.",
+  "tourActionsBody": "[DỊCH] Long-press a song for its actions, including Play next, queue, and song information. Opening the menu does not change your queue. Continue if there are no songs yet.",
+  "tourPlaylistsBody": "[DỊCH] Find Playlists in the library menu or your customized navigation. Use a song’s actions to add it to a playlist. Read the playlist guide for the full workflow.",
+  "tourQueueBody": "[DỊCH] Open Queue from the full player to see upcoming songs. Its button depends on your layout. You can look without reordering or removing anything.",
+  "tourLyricsBody": "[DỊCH] Open Lyrics in the full player if your layout includes it. Lyrics are not available for every song. Continue or read the manual if the control or lyrics are unavailable.",
+  "tourNavBody": "[DỊCH] Long-press the navigation bar to customize it, or open Navigation settings below. Choose your own tabs and order; this guide never changes them for you.",
+  "tourPlayerLayoutTitle": "[DỊCH] A player that fits you",
+  "tourLayoutBody": "[DỊCH] Explore Player layout to choose how your player looks and which actions it shows. Changes are optional and yours to make.",
+  "tourOutputTitle": "[DỊCH] Know your output",
+  "tourOutputBody": "[DỊCH] Audio settings show the available output paths. USB DAC and device hi-res support depend on connected hardware. This guide does not enable a mode or promise bit-perfect output; check the player’s output indicator.",
+  "tourDspTitle": "[DỊCH] Shape sound deliberately",
+  "tourDspBody": "[DỊCH] The equalizer and other DSP tools are optional. Processing changes the signal and is bypassed in bit-perfect mode. Explore the controls without enabling anything, and adjust to taste.",
+  "tourNotNow": "[DỊCH] Not now",
+  "tourEnd": "[DỊCH] End tour",
+  "tourStart": "[DỊCH] Start tour",
+  "tourContinue": "[DỊCH] Continue",
+  "tourUseCurrent": "[DỊCH] Use the current song",
+  "tourReadMore": "[DỊCH] Read this in the manual",
+  "tourOpenNavigation": "[DỊCH] Open Navigation settings",
+  "tourOpenLayout": "[DỊCH] Open Player layout",
+  "tourOpenAudio": "[DỊCH] Open Audio settings",
+  "tourActionConfirmed": "[DỊCH] Got it. On to the next step.",
+  "tourUnavailable": "[DỊCH] Control not visible? You can continue, or use the manual below.",
+  "onboardingShowMeAround": "[DỊCH] Show me around",
+  "onboardingStartListening": "[DỊCH] Start listening",
+  "onboardingExplore": "[DỊCH] Explore Flick",
+  "musicImportChooseFolder": "[DỊCH] Choose music folder",
+  "musicImportChooseAnother": "[DỊCH] Choose another folder",
+  "musicImportPrivacy": "[DỊCH] Flick can find music through Android's media library, or scan folders you choose. Manage sources later in Settings.",
+  "musicImportPicking": "[DỊCH] Choose a folder in the system picker. You can cancel and come back later.",
+  "musicImportScanning": "[DỊCH] Scanning your music. You can keep exploring while it runs.",
+  "musicImportStopping": "[DỊCH] Stopping the scan…",
+  "musicImportEmpty": "[DỊCH] No supported music found. Try another source or folder.",
+  "musicImportCancelled": "[DỊCH] Import cancelled. Any songs already imported stay in your library. Try again whenever you like.",
+  "musicImportUnavailable": "[DỊCH] This folder is unavailable. Reconnect the storage and retry, or choose the folder again to restore access.",
+  "musicImportFailed": "[DỊCH] Could not import this folder. Check that it is accessible, then retry or choose another folder.",
+  "musicImportOverlapping": "[DỊCH] This folder overlaps one already in your library. Choose a different folder, or rescan the existing one in Settings.",
+  "musicImportBusy": "[DỊCH] Another library task is running. Wait for it to finish or stop it before importing.",
+  "musicImportInterrupted": "[DỊCH] The last import was interrupted. Retry to scan this folder again, or choose another folder.",
+  "musicImportLibraryCount": "[DỊCH] {count, plural, =0{No songs in your library yet.} one{1 song in your library.} other{{count} songs in your library.}}",
   "@musicImportLibraryCount": {
     "placeholders": {
       "count": {
@@ -155,7 +155,7 @@
       }
     }
   },
-  "musicImportFound": "{count, plural, one{1 song found} other{{count} songs found}}",
+  "musicImportFound": "[DỊCH] {count, plural, one{1 song found} other{{count} songs found}}",
   "@musicImportFound": {
     "placeholders": {
       "count": {
@@ -163,7 +163,7 @@
       }
     }
   },
-  "musicImportProcessed": "{processed} of {total} files processed",
+  "musicImportProcessed": "[DỊCH] {processed} of {total} files processed",
   "@musicImportProcessed": {
     "placeholders": {
       "processed": {
@@ -174,95 +174,95 @@
       }
     }
   },
-  "filipinoDonationNote": "Thank you for supporting Flick.",
+  "filipinoDonationNote": "[DỊCH] Thank you for supporting Flick.",
   "@filipinoDonationNote": {
     "description": "Personal note shown only in the Taglish locale, above the donation cards."
   },
-  "playingLabel": "Playing",
+  "playingLabel": "[DỊCH] Playing",
   "@playingLabel": {
     "description": "Compact player status heading; the Filipino Baybayin label says Tumutugtog."
   },
-  "aDraggableOverlayShowsWhileUsing": "A draggable overlay shows while using other apps",
+  "aDraggableOverlayShowsWhileUsing": "[DỊCH] A draggable overlay shows while using other apps",
   "@aDraggableOverlayShowsWhileUsing": {
     "description": "lib/features/settings/screens/playback_display_settings_screen.dart:85"
   },
-  "aLittleRecordOfWhatStayed": "A little record of what stayed on repeat.",
+  "aLittleRecordOfWhatStayed": "[DỊCH] A little record of what stayed on repeat.",
   "@aLittleRecordOfWhatStayed": {
     "description": "lib/features/recap/screens/listening_recap_screen.dart:476"
   },
-  "aNewerFlickBuildIsOn": "A newer Flick build is on the Play Store.",
+  "aNewerFlickBuildIsOn": "[DỊCH] A newer Flick build is on the Play Store.",
   "@aNewerFlickBuildIsOn": {
     "description": "lib/features/menu/screens/menu_screen.dart:1234"
   },
-  "aPlaylistWithThisNameAlready": "A playlist with this name already exists",
+  "aPlaylistWithThisNameAlready": "[DỊCH] A playlist with this name already exists",
   "@aPlaylistWithThisNameAlready": {
     "description": "lib/features/playlists/screens/playlists_screen.dart:444"
   },
-  "aPremiumMusicPlayerWithCustom": "A premium music player with custom UAC 2.0 powered by Rust for the best audio experience.",
+  "aPremiumMusicPlayerWithCustom": "[DỊCH] A premium music player with custom UAC 2.0 powered by Rust for the best audio experience.",
   "@aPremiumMusicPlayerWithCustom": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:470"
   },
-  "aSmoothContinuousWaveAcrossFrequencies": "A smooth continuous wave across frequencies",
+  "aSmoothContinuousWaveAcrossFrequencies": "[DỊCH] A smooth continuous wave across frequencies",
   "@aSmoothContinuousWaveAcrossFrequencies": {
     "description": "lib/features/settings/screens/visualizer_settings_screen.dart:87"
   },
-  "aSongWithALongTitle": "A song with a long title to preview",
+  "aSongWithALongTitle": "[DỊCH] A song with a long title to preview",
   "@aSongWithALongTitle": {
     "description": "lib/features/settings/widgets/mini_player_customization.dart:369"
   },
-  "aSwipeGestureWhenConfigured": "A swipe gesture (when configured) toggles an inline visualizer inside the mini player.",
+  "aSwipeGestureWhenConfigured": "[DỊCH] A swipe gesture (when configured) toggles an inline visualizer inside the mini player.",
   "@aSwipeGestureWhenConfigured": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
-  "aTighterMixOfFavoritesAnd": "A tighter mix of favorites and the songs you keep circling back to.",
+  "aTighterMixOfFavoritesAnd": "[DỊCH] A tighter mix of favorites and the songs you keep circling back to.",
   "@aTighterMixOfFavoritesAnd": {
     "description": "lib/features/menu/screens/menu_screen.dart:1768"
   },
-  "aWeekAndCountingYourDedication": "A week and counting — your dedication shows.",
+  "aWeekAndCountingYourDedication": "[DỊCH] A week and counting — your dedication shows.",
   "@aWeekAndCountingYourDedication": {
     "description": "lib/features/milestone/widgets/streak_popup.dart:95"
   },
-  "aaudio": "AAudio",
+  "aaudio": "[DỊCH] AAudio",
   "@aaudio": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:680"
   },
-  "aaudioAndroid81": "AAudio (Android 8.1+)",
+  "aaudioAndroid81": "[DỊCH] AAudio (Android 8.1+)",
   "@aaudioAndroid81": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:638"
   },
-  "aaudioWithOpenslEsFallbackDefault": "AAudio with OpenSL ES fallback (default)",
+  "aaudioWithOpenslEsFallbackDefault": "[DỊCH] AAudio with OpenSL ES fallback (default)",
   "@aaudioWithOpenslEsFallbackDefault": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:637"
   },
-  "about": "About",
+  "about": "[DỊCH] About",
   "@about": {
     "description": "lib/features/artists/screens/artist_detail_screen.dart:654"
   },
-  "aboutFlickPlayer": "About Flick Player",
+  "aboutFlickPlayer": "[DỊCH] About Flick Player",
   "@aboutFlickPlayer": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:419"
   },
-  "aboutThisAlbum": "About this album",
+  "aboutThisAlbum": "[DỊCH] About this album",
   "@aboutThisAlbum": {
     "description": "lib/features/albums/screens/album_detail_screen.dart:519"
   },
-  "aboutThem": "About them",
+  "aboutThem": "[DỊCH] About them",
   "@aboutThem": {
     "description": "Artist detail biography section and its expanded sheet."
   },
-  "absoluteVolumeSync": "Absolute Volume Sync",
+  "absoluteVolumeSync": "[DỊCH] Absolute Volume Sync",
   "@absoluteVolumeSync": {
     "description": "lib/features/settings/screens/bluetooth_settings_screen.dart:398"
   },
-  "accentColor": "Accent Color",
+  "accentColor": "[DỊCH] Accent Color",
   "@accentColor": {
     "description": "lib/features/settings/screens/widget_settings_screen.dart:263"
   },
-  "accuraterip": "AccurateRip",
+  "accuraterip": "[DỊCH] AccurateRip",
   "@accuraterip": {
     "description": "lib/features/player/widgets/bit_perfect_indicator.dart:1102"
   },
-  "achieved": "Achieved {arg1}",
+  "achieved": "[DỊCH] Achieved {arg1}",
   "@achieved": {
     "description": "lib/features/milestone/widgets/milestone_card.dart:211",
     "placeholders": {
@@ -271,15 +271,15 @@
       }
     }
   },
-  "achievementUnlocked": "ACHIEVEMENT UNLOCKED",
+  "achievementUnlocked": "[DỊCH] ACHIEVEMENT UNLOCKED",
   "@achievementUnlocked": {
     "description": "lib/features/milestone/widgets/milestone_card.dart:174"
   },
-  "activateFallback": "Activate Fallback",
+  "activateFallback": "[DỊCH] Activate Fallback",
   "@activateFallback": {
     "description": "lib/widgets/uac2/uac2_fallback_manager.dart:179"
   },
-  "active": "Active",
+  "active": "[DỊCH] Active",
   "@active": {
     "description": "lib/features/player/widgets/bit_perfect_indicator.dart:670"
   },
