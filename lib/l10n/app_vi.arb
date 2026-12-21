@@ -6204,7 +6204,7 @@
   "@localData": {
     "description": "lib/features/settings/screens/privacy_policy_screen.dart:39"
   },
-  "@@locale": "en",
+  "@@locale": "vi",
   "locked": "Locked",
   "@locked": {
     "description": "lib/features/milestone/screens/milestones_screen.dart:588"
