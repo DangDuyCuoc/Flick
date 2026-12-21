@@ -1,27 +1,27 @@
 {
-  "appRouterTitle": "[DỊCH] App Router",
-  "appRouterSubtitle": "[DỊCH] Experimental · Play another app through Flick’s USB output.",
-  "appRouterRoutingSection": "[DỊCH] Routing",
-  "appRouterOptionsSection": "[DỊCH] Options",
-  "appRouterEnable": "[DỊCH] Enable App Router",
-  "appRouterEnableHint": "[DỊCH] Shows the controls. You still start each session manually.",
-  "appRouterSilencePhoneOutput": "[DỊCH] Silence phone output while routing",
-  "appRouterPhoneOutputSummary": "[DỊCH] Sets Android Media volume to zero, which also affects other apps. DAC volume stays the same.",
-  "appRouterSilencePhoneOutputHint": "[DỊCH] Sets Android Media volume to zero, not DAC volume. Other media apps are silenced too. Restores the previous level on Stop unless you change volume or audio outputs. Change this before starting.",
-  "appRouterPhoneOutputSilenced": "[DỊCH] Android media output silenced · DAC volume unchanged",
-  "appRouterUnavailable": "[DỊCH] Requires Android 10 or newer and a compatible USB DAC.",
-  "appRouterEchoTitle": "[DỊCH] Check for sound from the phone",
-  "appRouterEchoWarning": "[DỊCH] Android copies audio instead of replacing normal output. If both the phone and DAC sound, use the optional phone-output silencing or lower Android Media volume to zero. The source app keeps playing after Stop or DAC disconnection.",
-  "appRouterCaptureExplanation": "[DỊCH] Only audio that the selected app allows Android to capture can be routed. Android may mix or resample it before Flick receives it. This is not verified source-to-DAC bit-perfect playback, and latency makes it unsuitable for video.",
-  "appRouterSource": "[DỊCH] Music app",
-  "appRouterChooseSource": "[DỊCH] Choose an app",
-  "appRouterDac": "[DỊCH] USB DAC",
-  "appRouterChooseDac": "[DỊCH] Choose a connected DAC",
-  "appRouterNoDacs": "[DỊCH] No USB DAC found. Connect one, then refresh.",
-  "appRouterRefresh": "[DỊCH] Refresh DACs",
-  "appRouterFormat": "[DỊCH] Capture: 48 kHz · 16-bit · stereo PCM",
-  "appRouterSourceUnverified": "[DỊCH] Source fidelity unverified",
-  "appRouterDacRate": "[DỊCH] DAC: {rate} Hz",
+  "appRouterTitle": "Bộ định tuyến ứng dụng",
+  "appRouterSubtitle": "Experimental · Play another app through Flick’s USB output.",
+  "appRouterRoutingSection": "Định tuyến",
+  "appRouterOptionsSection": "Tùy chọn",
+  "appRouterEnable": "Bật Bộ định tuyến ứng dụng",
+  "appRouterEnableHint": "Shows the controls. You still start each session manually.",
+  "appRouterSilencePhoneOutput": "Silence phone output while routing",
+  "appRouterPhoneOutputSummary": "Sets Android Media volume to zero, which also affects other apps. DAC volume stays the same.",
+  "appRouterSilencePhoneOutputHint": "Sets Android Media volume to zero, not DAC volume. Other media apps are silenced too. Restores the previous level on Dừng unless you change volume or audio outputs. Change this before starting.",
+  "appRouterPhoneOutputSilenced": "Android media output silenced · DAC volume unchanged",
+  "appRouterUnavailable": "Requires Android 10 or newer and a compatible USB DAC.",
+  "appRouterEchoTitle": "Check for sound from the phone",
+  "appRouterEchoWarning": "Android copies audio instead of replacing normal output. If both the phone and DAC sound, use the optional phone-output silencing or lower Android Media volume to zero. The source app keeps playing after Dừng or DAC disconnection.",
+  "appRouterCaptureExplanation": "Only audio that the selected app allows Android to capture can be routed. Android may mix or resample it before Flick receives it. This is not verified source-to-DAC bit-perfect playback, and latency makes it unsuitable for video.",
+  "appRouterSource": "Ứng dụng nhạc",
+  "appRouterChooseSource": "Chọn một ứng dụng",
+  "appRouterDac": "USB DAC",
+  "appRouterChooseDac": "Choose a connected DAC",
+  "appRouterNoDacs": "No USB DAC found. Connect one, then refresh.",
+  "appRouterRefresh": "Làm mới DACs",
+  "appRouterFormat": "Capture: 48 kHz · 16-bit · stereo PCM",
+  "appRouterSourceUnverified": "Source fidelity unverified",
+  "appRouterDacRate": "DAC: {rate} Hz",
   "@appRouterDacRate": {
     "placeholders": {
       "rate": {
@@ -29,7 +29,7 @@
       }
     }
   },
-  "appRouterBufferFill": "[DỊCH] Buffer: {buffer} ms",
+  "appRouterBufferFill": "Buffer: {buffer} ms",
   "@appRouterBufferFill": {
     "placeholders": {
       "buffer": {
@@ -37,34 +37,34 @@
       }
     }
   },
-  "appRouterNoAudio": "[DỊCH] Only silence has arrived so far. Start music in the selected app. If phone-output silencing is enabled, stop routing, turn it off and retry; some devices also silence capture. Otherwise, the app or device may block capture.",
-  "appRouterStop": "[DỊCH] Stop routing",
-  "appRouterStart": "[DỊCH] Start routing",
-  "appRouterStartHint": "[DỊCH] Grant Android audio access and capture permission, then play in the selected app.",
-  "appRouterAfterStart": "[DỊCH] Then open your music app and play there. Flick’s playback stays stopped until you stop routing and explicitly play in Flick again.",
-  "appRouterHowItWorks": "[DỊCH] How routing works",
-  "appRouterPermissions": "[DỊCH] Android will ask for audio access (labelled microphone) and capture consent. Flick captures playback only, not the microphone. Nothing is saved or sent over the network.",
-  "appRouterPermissionDenied": "[DỊCH] Audio capture or USB permission was not granted.",
-  "appRouterSearchApps": "[DỊCH] Search installed apps",
-  "appRouterNoApps": "[DỊCH] No matching apps.",
-  "appRouterCheckingPermissions": "[DỊCH] Checking audio and USB permissions…",
-  "appRouterPreparing": "[DỊCH] Stopping Flick playback…",
-  "appRouterConsent": "[DỊCH] Waiting for Android consent…",
-  "appRouterStarting": "[DỊCH] Starting audio capture…",
-  "appRouterCapturing": "[DỊCH] Routing audio",
-  "appRouterStopping": "[DỊCH] Stopping and releasing USB…",
-  "appRouterFailed": "[DỊCH] Routing stopped with an error",
-  "appRouterStopped": "[DỊCH] Not routing",
-  "appRouterEnableRequired": "[DỊCH] Enable App Router on Android 10 or newer first.",
-  "appRouterAlreadyRunning": "[DỊCH] An App Router session is already starting or running.",
-  "appRouterStopBeforeChanging": "[DỊCH] Stop App Router before changing phone-output silencing.",
-  "appRouterSaveFailed": "[DỊCH] Could not save the App Router setting.",
-  "appRouterDiagnosticsTitle": "[DỊCH] Session diagnostics",
-  "appRouterDiagnosticsHint": "[DỊCH] Copy device, app and stream details—no audio or track information. The last session is kept only while Flick’s process is running. Review the report before sharing.",
-  "appRouterDiagnosticsEmpty": "[DỊCH] Start a routing session to collect diagnostics. Copying never starts playback or capture.",
-  "appRouterDiagnosticsCurrent": "[DỊCH] Current session",
-  "appRouterDiagnosticsLast": "[DỊCH] Last session",
-  "appRouterDiagnosticsSummary": "[DỊCH] {seconds} s · Underruns: {underruns} · Dropped samples: {dropped}",
+  "appRouterNoAudio": "Only silence has arrived so far. Bắt đầu music in the selected app. If phone-output silencing is enabled, stop routing, turn it off and retry; some devices also silence capture. Otherwise, the app or device may block capture.",
+  "appRouterStop": "Dừng routing",
+  "appRouterStart": "Bắt đầu routing",
+  "appRouterStartHint": "Grant Android audio access and capture permission, then play in the selected app.",
+  "appRouterAfterStart": "Then open your music app and play there. Flick’s playback stays stopped until you stop routing and explicitly play in Flick again.",
+  "appRouterHowItWorks": "How routing works",
+  "appRouterPermissions": "Android will ask for audio access (labelled microphone) and capture consent. Flick captures playback only, not the microphone. Nothing is saved or sent over the network.",
+  "appRouterPermissionDenied": "Âm thanh capture or USB permission was not granted.",
+  "appRouterSearchApps": "Tìm kiếm installed apps",
+  "appRouterNoApps": "No matching apps.",
+  "appRouterCheckingPermissions": "Checking audio and USB permissions…",
+  "appRouterPreparing": "Dừngping Flick playback…",
+  "appRouterConsent": "Waiting for Android consent…",
+  "appRouterStarting": "Bắt đầuing audio capture…",
+  "appRouterCapturing": "Định tuyến audio",
+  "appRouterStopping": "Dừngping and releasing USB…",
+  "appRouterFailed": "Định tuyến stopped with an error",
+  "appRouterStopped": "Not routing",
+  "appRouterEnableRequired": "Bật Bộ định tuyến ứng dụng on Android 10 or newer first.",
+  "appRouterAlreadyRunning": "An Bộ định tuyến ứng dụng session is already starting or running.",
+  "appRouterStopBeforeChanging": "Dừng Bộ định tuyến ứng dụng before changing phone-output silencing.",
+  "appRouterSaveFailed": "Could not save the Bộ định tuyến ứng dụng setting.",
+  "appRouterDiagnosticsTitle": "Session diagnostics",
+  "appRouterDiagnosticsHint": "Copy device, app and stream details—no audio or track information. The last session is kept only while Flick’s process is running. Review the report before sharing.",
+  "appRouterDiagnosticsEmpty": "Bắt đầu a routing session to collect diagnostics. Copying never starts playback or capture.",
+  "appRouterDiagnosticsCurrent": "Current session",
+  "appRouterDiagnosticsLast": "Last session",
+  "appRouterDiagnosticsSummary": "{seconds} s · Underruns: {underruns} · Dropped samples: {dropped}",
   "@appRouterDiagnosticsSummary": {
     "placeholders": {
       "seconds": {
@@ -78,76 +78,76 @@
       }
     }
   },
-  "appRouterCopyDiagnostics": "[DỊCH] Copy diagnostics",
-  "appRouterDiagnosticsCopied": "[DỊCH] App Router diagnostics copied",
-  "lockScreenVisualizerTitle": "[DỊCH] Lock-screen visualizer",
-  "lockScreenVisualizerDescription": "[DỊCH] Show only a smooth, full-screen visualizer on pure black over the lock screen. AOD-style, not system AOD. Your device stays locked. Does not open automatically.",
-  "lockScreenVisualizerOpen": "[DỊCH] Open visualizer screen",
-  "lockScreenVisualizerInstructions": "[DỊCH] Open here, then lock and wake your phone. Uses your visualizer style, colors, frequency and movement. Tap or use Back to close. Normal screen timeout still applies; no animation on system AOD.",
-  "lockScreenVisualizerHint": "[DỊCH] Tap or use Back to close. Your device stays locked. This view does not animate on system AOD.",
-  "lockScreenVisualizerNoTrack": "[DỊCH] Play a song in Flick to see its spectrum.",
-  "lockScreenVisualizerPaused": "[DỊCH] Playback paused",
-  "lockScreenVisualizerOpenFailed": "[DỊCH] Could not open. Keep Flick unlocked, use Standard or Flick Audio Engine PCM, and allow microphone access if requested.",
-  "lockScreenVisualizerSimulatedTitle": "[DỊCH] Simulated AOD (experimental)",
-  "lockScreenVisualizerSimulatedDescription": "[DỊCH] Wakes the display when you lock it while a song is playing and shows the same visualizer. This is not the system AOD: the screen stays on, uses more battery, and needs Display over other apps. Stops after 30 minutes or on low battery.",
-  "lockScreenVisualizerSimulatedPermission": "[DỊCH] Allow Display over other apps in system settings to use Simulated AOD.",
-  "tourCore": "[DỊCH] Find & play music",
-  "tourLibrary": "[DỊCH] Library tools",
-  "tourPlayer": "[DỊCH] Player & queue",
-  "tourAppearance": "[DỊCH] Make Flick yours",
-  "tourAudio": "[DỊCH] Audio & output",
-  "tourGuides": "[DỊCH] Explore guides",
-  "tourPickerBody": "[DỊCH] Choose a short guide. Try the real controls, or continue at your own pace.",
-  "tourWelcomeTitle": "[DỊCH] Your music, one step away",
-  "tourWelcomeBody": "[DỊCH] Find a song, play it, and meet your player. You can use the real controls, continue without trying them, or leave at any time.",
-  "tourAddBody": "[DỊCH] Choose a music folder to scan just that folder. You can cancel the picker or continue without adding anything. Songs and player controls will be here when your library is ready.",
-  "tourSearchBody": "[DỊCH] Type a song or artist into the highlighted search field. Search lives in its own tab when you add it to your navigation. Continue if you would rather browse.",
-  "tourPlayTitle": "[DỊCH] Pick something to play",
-  "tourPlayBody": "[DỊCH] Tap a song you want to hear. The guide moves on when playback starts. Nothing starts automatically; if music is unavailable or playback fails, you can still continue.",
-  "tourMiniBody": "[DỊCH] The mini player follows your music. Tap it to open the full player, or use Open player below. A song must be loaded first; you can continue without one.",
-  "tourFullBody": "[DỊCH] Use the player to pause, skip, and seek. Queue, lyrics, and other actions depend on your chosen layout. The guide will not change your volume, queue, or audio settings.",
-  "tourFinishTitle": "[DỊCH] Take it from here",
-  "tourFinishBody": "[DỊCH] Done closes this guide. Explore another guide whenever you like, or find them again in Settings → App info → Interactive Tutorial.",
-  "tourSortBody": "[DỊCH] Open the highlighted sort control to explore sorting and filters. Opening it is enough for this guide; no need to change your library view.",
-  "tourActionsBody": "[DỊCH] Long-press a song for its actions, including Play next, queue, and song information. Opening the menu does not change your queue. Continue if there are no songs yet.",
-  "tourPlaylistsBody": "[DỊCH] Find Playlists in the library menu or your customized navigation. Use a song’s actions to add it to a playlist. Read the playlist guide for the full workflow.",
-  "tourQueueBody": "[DỊCH] Open Queue from the full player to see upcoming songs. Its button depends on your layout. You can look without reordering or removing anything.",
-  "tourLyricsBody": "[DỊCH] Open Lyrics in the full player if your layout includes it. Lyrics are not available for every song. Continue or read the manual if the control or lyrics are unavailable.",
-  "tourNavBody": "[DỊCH] Long-press the navigation bar to customize it, or open Navigation settings below. Choose your own tabs and order; this guide never changes them for you.",
-  "tourPlayerLayoutTitle": "[DỊCH] A player that fits you",
-  "tourLayoutBody": "[DỊCH] Explore Player layout to choose how your player looks and which actions it shows. Changes are optional and yours to make.",
-  "tourOutputTitle": "[DỊCH] Know your output",
-  "tourOutputBody": "[DỊCH] Audio settings show the available output paths. USB DAC and device hi-res support depend on connected hardware. This guide does not enable a mode or promise bit-perfect output; check the player’s output indicator.",
-  "tourDspTitle": "[DỊCH] Shape sound deliberately",
-  "tourDspBody": "[DỊCH] The equalizer and other DSP tools are optional. Processing changes the signal and is bypassed in bit-perfect mode. Explore the controls without enabling anything, and adjust to taste.",
-  "tourNotNow": "[DỊCH] Not now",
-  "tourEnd": "[DỊCH] End tour",
-  "tourStart": "[DỊCH] Start tour",
-  "tourContinue": "[DỊCH] Continue",
-  "tourUseCurrent": "[DỊCH] Use the current song",
-  "tourReadMore": "[DỊCH] Read this in the manual",
-  "tourOpenNavigation": "[DỊCH] Open Navigation settings",
-  "tourOpenLayout": "[DỊCH] Open Player layout",
-  "tourOpenAudio": "[DỊCH] Open Audio settings",
-  "tourActionConfirmed": "[DỊCH] Got it. On to the next step.",
-  "tourUnavailable": "[DỊCH] Control not visible? You can continue, or use the manual below.",
-  "onboardingShowMeAround": "[DỊCH] Show me around",
-  "onboardingStartListening": "[DỊCH] Start listening",
-  "onboardingExplore": "[DỊCH] Explore Flick",
-  "musicImportChooseFolder": "[DỊCH] Choose music folder",
-  "musicImportChooseAnother": "[DỊCH] Choose another folder",
-  "musicImportPrivacy": "[DỊCH] Flick can find music through Android's media library, or scan folders you choose. Manage sources later in Settings.",
-  "musicImportPicking": "[DỊCH] Choose a folder in the system picker. You can cancel and come back later.",
-  "musicImportScanning": "[DỊCH] Scanning your music. You can keep exploring while it runs.",
-  "musicImportStopping": "[DỊCH] Stopping the scan…",
-  "musicImportEmpty": "[DỊCH] No supported music found. Try another source or folder.",
-  "musicImportCancelled": "[DỊCH] Import cancelled. Any songs already imported stay in your library. Try again whenever you like.",
-  "musicImportUnavailable": "[DỊCH] This folder is unavailable. Reconnect the storage and retry, or choose the folder again to restore access.",
-  "musicImportFailed": "[DỊCH] Could not import this folder. Check that it is accessible, then retry or choose another folder.",
-  "musicImportOverlapping": "[DỊCH] This folder overlaps one already in your library. Choose a different folder, or rescan the existing one in Settings.",
-  "musicImportBusy": "[DỊCH] Another library task is running. Wait for it to finish or stop it before importing.",
-  "musicImportInterrupted": "[DỊCH] The last import was interrupted. Retry to scan this folder again, or choose another folder.",
-  "musicImportLibraryCount": "[DỊCH] {count, plural, =0{No songs in your library yet.} one{1 song in your library.} other{{count} songs in your library.}}",
+  "appRouterCopyDiagnostics": "Copy diagnostics",
+  "appRouterDiagnosticsCopied": "Bộ định tuyến ứng dụng diagnostics copied",
+  "lockScreenVisualizerTitle": "Lock-screen visualizer",
+  "lockScreenVisualizerDescription": "Show only a smooth, full-screen visualizer on pure black over the lock screen. AOD-style, not system AOD. Your device stays locked. Does not open automatically.",
+  "lockScreenVisualizerOpen": "Open visualizer screen",
+  "lockScreenVisualizerInstructions": "Open here, then lock and wake your phone. Uses your visualizer style, colors, frequency and movement. Tap or use Back to close. Normal screen timeout still applies; no animation on system AOD.",
+  "lockScreenVisualizerHint": "Tap or use Back to close. Your device stays locked. This view does not animate on system AOD.",
+  "lockScreenVisualizerNoTrack": "Play a song in Flick to see its spectrum.",
+  "lockScreenVisualizerPaused": "Playback paused",
+  "lockScreenVisualizerOpenFailed": "Could not open. Keep Flick unlocked, use Standard or Flick Âm thanh Engine PCM, and allow microphone access if requested.",
+  "lockScreenVisualizerSimulatedTitle": "Simulated AOD (experimental)",
+  "lockScreenVisualizerSimulatedDescription": "Wakes the display when you lock it while a song is playing and shows the same visualizer. This is not the system AOD: the screen stays on, uses more battery, and needs Display over other apps. Dừngs after 30 minutes or on low battery.",
+  "lockScreenVisualizerSimulatedPermission": "Allow Display over other apps in system settings to use Simulated AOD.",
+  "tourCore": "Find & play music",
+  "tourLibrary": "Library tools",
+  "tourPlayer": "Player & queue",
+  "tourAppearance": "Make Flick yours",
+  "tourAudio": "Âm thanh & output",
+  "tourGuides": "Explore guides",
+  "tourPickerBody": "Choose a short guide. Try the real controls, or continue at your own pace.",
+  "tourWelcomeTitle": "Your music, one step away",
+  "tourWelcomeBody": "Find a song, play it, and meet your player. You can use the real controls, continue without trying them, or leave at any time.",
+  "tourAddBody": "Choose a music folder to scan just that folder. You can cancel the picker or continue without adding anything. Songs and player controls will be here when your library is ready.",
+  "tourSearchBody": "Type a song or artist into the highlighted search field. Tìm kiếm lives in its own tab when you add it to your navigation. Continue if you would rather browse.",
+  "tourPlayTitle": "Pick something to play",
+  "tourPlayBody": "Tap a song you want to hear. The guide moves on when playback starts. Nothing starts automatically; if music is unavailable or playback fails, you can still continue.",
+  "tourMiniBody": "The mini player follows your music. Tap it to open the full player, or use Open player below. A song must be loaded first; you can continue without one.",
+  "tourFullBody": "Use the player to pause, skip, and seek. Queue, lyrics, and other actions depend on your chosen layout. The guide will not change your volume, queue, or audio settings.",
+  "tourFinishTitle": "Take it from here",
+  "tourFinishBody": "Done closes this guide. Explore another guide whenever you like, or find them again in Cài đặt → App info → Interactive Tutorial.",
+  "tourSortBody": "Open the highlighted sort control to explore sorting and filters. Opening it is enough for this guide; no need to change your library view.",
+  "tourActionsBody": "Long-press a song for its actions, including Play next, queue, and song information. Opening the menu does not change your queue. Continue if there are no songs yet.",
+  "tourPlaylistsBody": "Find Playlists in the library menu or your customized navigation. Use a song’s actions to add it to a playlist. Read the playlist guide for the full workflow.",
+  "tourQueueBody": "Open Queue from the full player to see upcoming songs. Its button depends on your layout. You can look without reordering or removing anything.",
+  "tourLyricsBody": "Open Lyrics in the full player if your layout includes it. Lyrics are not available for every song. Continue or read the manual if the control or lyrics are unavailable.",
+  "tourNavBody": "Long-press the navigation bar to customize it, or open Navigation settings below. Choose your own tabs and order; this guide never changes them for you.",
+  "tourPlayerLayoutTitle": "A player that fits you",
+  "tourLayoutBody": "Explore Player layout to choose how your player looks and which actions it shows. Changes are optional and yours to make.",
+  "tourOutputTitle": "Know your output",
+  "tourOutputBody": "Âm thanh settings show the available output paths. USB DAC and device hi-res support depend on connected hardware. This guide does not enable a mode or promise bit-perfect output; check the player’s output indicator.",
+  "tourDspTitle": "Shape sound deliberately",
+  "tourDspBody": "The equalizer and other DSP tools are optional. Processing changes the signal and is bypassed in bit-perfect mode. Explore the controls without enabling anything, and adjust to taste.",
+  "tourNotNow": "Not now",
+  "tourEnd": "End tour",
+  "tourStart": "Bắt đầu tour",
+  "tourContinue": "Continue",
+  "tourUseCurrent": "Use the current song",
+  "tourReadMore": "Read this in the manual",
+  "tourOpenNavigation": "Open Navigation settings",
+  "tourOpenLayout": "Open Player layout",
+  "tourOpenAudio": "Open Âm thanh settings",
+  "tourActionConfirmed": "Got it. On to the next step.",
+  "tourUnavailable": "Control not visible? You can continue, or use the manual below.",
+  "onboardingShowMeAround": "Show me around",
+  "onboardingStartListening": "Bắt đầu listening",
+  "onboardingExplore": "Explore Flick",
+  "musicImportChooseFolder": "Choose music folder",
+  "musicImportChooseAnother": "Choose another folder",
+  "musicImportPrivacy": "Flick can find music through Android's media library, or scan folders you choose. Manage sources later in Cài đặt.",
+  "musicImportPicking": "Choose a folder in the system picker. You can cancel and come back later.",
+  "musicImportScanning": "Scanning your music. You can keep exploring while it runs.",
+  "musicImportStopping": "Dừngping the scan…",
+  "musicImportEmpty": "No supported music found. Try another source or folder.",
+  "musicImportCancelled": "Import cancelled. Any songs already imported stay in your library. Try again whenever you like.",
+  "musicImportUnavailable": "This folder is unavailable. Reconnect the storage and retry, or choose the folder again to restore access.",
+  "musicImportFailed": "Could not import this folder. Check that it is accessible, then retry or choose another folder.",
+  "musicImportOverlapping": "This folder overlaps one already in your library. Choose a different folder, or rescan the existing one in Cài đặt.",
+  "musicImportBusy": "Another library task is running. Wait for it to finish or stop it before importing.",
+  "musicImportInterrupted": "The last import was interrupted. Retry to scan this folder again, or choose another folder.",
+  "musicImportLibraryCount": "{count, plural, =0{No songs in your library yet.} one{1 song in your library.} other{{count} songs in your library.}}",
   "@musicImportLibraryCount": {
     "placeholders": {
       "count": {
@@ -155,7 +155,7 @@
       }
     }
   },
-  "musicImportFound": "[DỊCH] {count, plural, one{1 song found} other{{count} songs found}}",
+  "musicImportFound": "{count, plural, one{1 song found} other{{count} songs found}}",
   "@musicImportFound": {
     "placeholders": {
       "count": {
@@ -163,7 +163,7 @@
       }
     }
   },
-  "musicImportProcessed": "[DỊCH] {processed} of {total} files processed",
+  "musicImportProcessed": "{processed} of {total} files processed",
   "@musicImportProcessed": {
     "placeholders": {
       "processed": {
@@ -174,95 +174,95 @@
       }
     }
   },
-  "filipinoDonationNote": "[DỊCH] Thank you for supporting Flick.",
+  "filipinoDonationNote": "Thank you for supporting Flick.",
   "@filipinoDonationNote": {
     "description": "Personal note shown only in the Taglish locale, above the donation cards."
   },
-  "playingLabel": "[DỊCH] Playing",
+  "playingLabel": "Playing",
   "@playingLabel": {
     "description": "Compact player status heading; the Filipino Baybayin label says Tumutugtog."
   },
-  "aDraggableOverlayShowsWhileUsing": "[DỊCH] A draggable overlay shows while using other apps",
+  "aDraggableOverlayShowsWhileUsing": "A draggable overlay shows while using other apps",
   "@aDraggableOverlayShowsWhileUsing": {
     "description": "lib/features/settings/screens/playback_display_settings_screen.dart:85"
   },
-  "aLittleRecordOfWhatStayed": "[DỊCH] A little record of what stayed on repeat.",
+  "aLittleRecordOfWhatStayed": "A little record of what stayed on repeat.",
   "@aLittleRecordOfWhatStayed": {
     "description": "lib/features/recap/screens/listening_recap_screen.dart:476"
   },
-  "aNewerFlickBuildIsOn": "[DỊCH] A newer Flick build is on the Play Store.",
+  "aNewerFlickBuildIsOn": "A newer Flick build is on the Play Store.",
   "@aNewerFlickBuildIsOn": {
     "description": "lib/features/menu/screens/menu_screen.dart:1234"
   },
-  "aPlaylistWithThisNameAlready": "[DỊCH] A playlist with this name already exists",
+  "aPlaylistWithThisNameAlready": "A playlist with this name already exists",
   "@aPlaylistWithThisNameAlready": {
     "description": "lib/features/playlists/screens/playlists_screen.dart:444"
   },
-  "aPremiumMusicPlayerWithCustom": "[DỊCH] A premium music player with custom UAC 2.0 powered by Rust for the best audio experience.",
+  "aPremiumMusicPlayerWithCustom": "A premium music player with custom UAC 2.0 powered by Rust for the best audio experience.",
   "@aPremiumMusicPlayerWithCustom": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:470"
   },
-  "aSmoothContinuousWaveAcrossFrequencies": "[DỊCH] A smooth continuous wave across frequencies",
+  "aSmoothContinuousWaveAcrossFrequencies": "A smooth continuous wave across frequencies",
   "@aSmoothContinuousWaveAcrossFrequencies": {
     "description": "lib/features/settings/screens/visualizer_settings_screen.dart:87"
   },
-  "aSongWithALongTitle": "[DỊCH] A song with a long title to preview",
+  "aSongWithALongTitle": "A song with a long title to preview",
   "@aSongWithALongTitle": {
     "description": "lib/features/settings/widgets/mini_player_customization.dart:369"
   },
-  "aSwipeGestureWhenConfigured": "[DỊCH] A swipe gesture (when configured) toggles an inline visualizer inside the mini player.",
+  "aSwipeGestureWhenConfigured": "A swipe gesture (when configured) toggles an inline visualizer inside the mini player.",
   "@aSwipeGestureWhenConfigured": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
-  "aTighterMixOfFavoritesAnd": "[DỊCH] A tighter mix of favorites and the songs you keep circling back to.",
+  "aTighterMixOfFavoritesAnd": "A tighter mix of favorites and the songs you keep circling back to.",
   "@aTighterMixOfFavoritesAnd": {
     "description": "lib/features/menu/screens/menu_screen.dart:1768"
   },
-  "aWeekAndCountingYourDedication": "[DỊCH] A week and counting — your dedication shows.",
+  "aWeekAndCountingYourDedication": "A week and counting — your dedication shows.",
   "@aWeekAndCountingYourDedication": {
     "description": "lib/features/milestone/widgets/streak_popup.dart:95"
   },
-  "aaudio": "[DỊCH] AAudio",
+  "aaudio": "AÂm thanh",
   "@aaudio": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:680"
   },
-  "aaudioAndroid81": "[DỊCH] AAudio (Android 8.1+)",
+  "aaudioAndroid81": "AÂm thanh (Android 8.1+)",
   "@aaudioAndroid81": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:638"
   },
-  "aaudioWithOpenslEsFallbackDefault": "[DỊCH] AAudio with OpenSL ES fallback (default)",
+  "aaudioWithOpenslEsFallbackDefault": "AÂm thanh with OpenSL ES fallback (default)",
   "@aaudioWithOpenslEsFallbackDefault": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:637"
   },
-  "about": "[DỊCH] About",
+  "about": "Giới thiệu",
   "@about": {
     "description": "lib/features/artists/screens/artist_detail_screen.dart:654"
   },
-  "aboutFlickPlayer": "[DỊCH] About Flick Player",
+  "aboutFlickPlayer": "Giới thiệu Flick Player",
   "@aboutFlickPlayer": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:419"
   },
-  "aboutThisAlbum": "[DỊCH] About this album",
+  "aboutThisAlbum": "Giới thiệu this album",
   "@aboutThisAlbum": {
     "description": "lib/features/albums/screens/album_detail_screen.dart:519"
   },
-  "aboutThem": "[DỊCH] About them",
+  "aboutThem": "Giới thiệu them",
   "@aboutThem": {
     "description": "Artist detail biography section and its expanded sheet."
   },
-  "absoluteVolumeSync": "[DỊCH] Absolute Volume Sync",
+  "absoluteVolumeSync": "Absolute Âm lượng Sync",
   "@absoluteVolumeSync": {
     "description": "lib/features/settings/screens/bluetooth_settings_screen.dart:398"
   },
-  "accentColor": "[DỊCH] Accent Color",
+  "accentColor": "Accent Color",
   "@accentColor": {
     "description": "lib/features/settings/screens/widget_settings_screen.dart:263"
   },
-  "accuraterip": "[DỊCH] AccurateRip",
+  "accuraterip": "AccurateRip",
   "@accuraterip": {
     "description": "lib/features/player/widgets/bit_perfect_indicator.dart:1102"
   },
-  "achieved": "[DỊCH] Achieved {arg1}",
+  "achieved": "Achieved {arg1}",
   "@achieved": {
     "description": "lib/features/milestone/widgets/milestone_card.dart:211",
     "placeholders": {
@@ -271,15 +271,15 @@
       }
     }
   },
-  "achievementUnlocked": "[DỊCH] ACHIEVEMENT UNLOCKED",
+  "achievementUnlocked": "ACHIEVEMENT UNLOCKED",
   "@achievementUnlocked": {
     "description": "lib/features/milestone/widgets/milestone_card.dart:174"
   },
-  "activateFallback": "[DỊCH] Activate Fallback",
+  "activateFallback": "Activate Fallback",
   "@activateFallback": {
     "description": "lib/widgets/uac2/uac2_fallback_manager.dart:179"
   },
-  "active": "[DỊCH] Active",
+  "active": "Active",
   "@active": {
     "description": "lib/features/player/widgets/bit_perfect_indicator.dart:670"
   },
@@ -332,7 +332,7 @@
   "@addMusicFolder": {
     "description": "lib/features/settings/screens/library_settings_screen.dart:2117"
   },
-  "addMusicFoldersInSettings": "Add music folders in Settings",
+  "addMusicFoldersInSettings": "Add music folders in Cài đặt",
   "@addMusicFoldersInSettings": {
     "description": "lib/features/folders/screens/folders_screen.dart:376"
   },
@@ -374,7 +374,7 @@
       }
     }
   },
-  "addTheSearchTabVia": "Add the Search tab via long-press on the nav bar → Bottom Bar Settings.",
+  "addTheSearchTabVia": "Add the Tìm kiếm tab via long-press on the nav bar → Bottom Bar Cài đặt.",
   "@addTheSearchTabVia": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
@@ -547,7 +547,7 @@
   "@air": {
     "description": "lib/features/settings/screens/equalizer_screen.dart:1891"
   },
-  "alacAudio": "ALAC Audio",
+  "alacAudio": "ALAC Âm thanh",
   "@alacAudio": {
     "description": "lib/widgets/alac_conversion_indicator.dart:128"
   },
@@ -849,15 +849,15 @@
   "@android": {
     "description": "lib/features/settings/screens/casting_settings_screen.dart:121"
   },
-  "androidAudioApi": "Android Audio API",
+  "androidAudioApi": "Android Âm thanh API",
   "@androidAudioApi": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:346"
   },
-  "androidBlockedWritingToThisFile": "Android blocked writing to this file. Remove and re-add the folder in Settings to grant edit access, then try again.",
+  "androidBlockedWritingToThisFile": "Android blocked writing to this file. Remove and re-add the folder in Cài đặt to grant edit access, then try again.",
   "@androidBlockedWritingToThisFile": {
     "description": "lib/services/metadata_editor_service.dart:184"
   },
-  "androidDeveloperOptionsTheReliableWay": "Android Developer Options — the reliable way to switch codec (in-app forcing uses a hidden system API that is blocked on stock Android)",
+  "androidDeveloperOptionsTheReliableWay": "Android Developer Tùy chọn — the reliable way to switch codec (in-app forcing uses a hidden system API that is blocked on stock Android)",
   "@androidDeveloperOptionsTheReliableWay": {
     "description": "lib/features/settings/screens/bluetooth_settings_screen.dart:352"
   },
@@ -1127,19 +1127,19 @@
   "@attack": {
     "description": "lib/features/settings/screens/equalizer_screen.dart:3345"
   },
-  "audio": "Audio",
+  "audio": "Âm thanh",
   "@audio": {
     "description": "lib/features/settings/screens/audio_settings_screen.dart:40"
   },
-  "audioFocus": "Audio Focus",
+  "audioFocus": "Âm thanh Focus",
   "@audioFocus": {
     "description": "lib/features/settings/screens/uac2_settings_screen.dart:714"
   },
-  "audioFormat": "Audio Format",
+  "audioFormat": "Âm thanh Format",
   "@audioFormat": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:215"
   },
-  "audioFormatIsDisabled": "Audio Format is disabled",
+  "audioFormatIsDisabled": "Âm thanh Format is disabled",
   "@audioFormatIsDisabled": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:237"
   },
@@ -1163,11 +1163,11 @@
   "audioPathExplanationAndroidShared": "This route is managed by Android. Flick can describe the selected configuration, but cannot observe the USB payload or verify source-to-wire byte identity.",
   "audioPathExplanationNoDiagnostics": "No playback diagnostics are available yet. This summary will update when playback starts.",
   "audioPathChecksPassed": "Checks passed",
-  "audioSignalPath": "Audio Signal Path",
+  "audioSignalPath": "Âm thanh Signal Path",
   "@audioSignalPath": {
     "description": "lib/features/player/widgets/bit_perfect_indicator.dart:480"
   },
-  "audioTestingEquipment": "Audio Testing Equipment",
+  "audioTestingEquipment": "Âm thanh Testing Equipment",
   "@audioTestingEquipment": {
     "description": "lib/features/settings/screens/support_flick_screen.dart:173"
   },
@@ -1207,7 +1207,7 @@
   "@autoFill": {
     "description": "lib/features/player/screens/lyrics_sync_screen.dart:1689"
   },
-  "autoFocusSearch": "Auto-Focus Search",
+  "autoFocusSearch": "Auto-Focus Tìm kiếm",
   "@autoFocusSearch": {
     "description": "lib/features/settings/screens/interface_settings_screen.dart:137"
   },
@@ -1742,7 +1742,7 @@
   "@buffer": {
     "description": "lib/features/player/widgets/bit_perfect_indicator.dart:1024"
   },
-  "build": "{kAppVersion} (build {kAppBuild})",
+  "build": "{kAppPhiên bản} (build {kAppBuild})",
   "@build": {
     "description": "lib/core/constants/app_constants.dart:6",
     "placeholders": {
@@ -1852,7 +1852,7 @@
   "@cameraAndPhotos": {
     "description": "lib/features/settings/screens/privacy_policy_screen.dart:44"
   },
-  "cancel": "Cancel",
+  "cancel": "Hủy",
   "@cancel": {
     "description": "lib/features/player/widgets/online_lyrics_search_sheet.dart:1150"
   },
@@ -2039,7 +2039,7 @@
   "@chooseAction": {
     "description": "lib/features/settings/screens/player_layout_settings_screen.dart:968"
   },
-  "chooseAudioEngine": "Choose Audio Engine",
+  "chooseAudioEngine": "Choose Âm thanh Engine",
   "@chooseAudioEngine": {
     "description": "lib/features/menu/screens/menu_screen.dart:464"
   },
@@ -2095,11 +2095,11 @@
   "@clearArtworkCache2": {
     "description": "lib/features/settings/screens/library_settings_screen.dart:2162"
   },
-  "clearConvertedAudio": "Clear Converted Audio",
+  "clearConvertedAudio": "Clear Converted Âm thanh",
   "@clearConvertedAudio": {
     "description": "lib/features/settings/screens/library_settings_screen.dart:2176"
   },
-  "clearConvertedAudioCache": "Clear Converted Audio Cache?",
+  "clearConvertedAudioCache": "Clear Converted Âm thanh Cache?",
   "@clearConvertedAudioCache": {
     "description": "lib/features/settings/screens/library_settings_screen.dart:400"
   },
@@ -2152,7 +2152,7 @@
   "@codecControl": {
     "description": "lib/features/settings/screens/bluetooth_settings_screen.dart:341"
   },
-  "codecForcingUnavailableOnThisDevice": "Codec forcing unavailable on this device — set it via Developer Options → Bluetooth Audio Codec.",
+  "codecForcingUnavailableOnThisDevice": "Codec forcing unavailable on this device — set it via Developer Tùy chọn → Bluetooth Âm thanh Codec.",
   "@codecForcingUnavailableOnThisDevice": {
     "description": "lib/features/settings/screens/bluetooth_settings_screen.dart:152"
   },
@@ -2160,7 +2160,7 @@
   "@codecInfo": {
     "description": "lib/features/settings/screens/bluetooth_settings_screen.dart:444"
   },
-  "codecU0026Audio": "Codec & Audio",
+  "codecU0026Audio": "Codec & Âm thanh",
   "@codecU0026Audio": {
     "description": "lib/features/settings/screens/bluetooth_settings_screen.dart:336"
   },
@@ -2212,7 +2212,7 @@
   "@compressorOn": {
     "description": "lib/features/settings/screens/equalizer_screen.dart:3263"
   },
-  "configureDefaultStyleAndSensitivity": "Configure default style and sensitivity in Settings → Visualizer.",
+  "configureDefaultStyleAndSensitivity": "Configure default style and sensitivity in Cài đặt → Visualizer.",
   "@configureDefaultStyleAndSensitivity": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
@@ -2220,7 +2220,7 @@
   "@configureLyricsSavingAndFetching": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
-  "configureSwipeBehaviorInSettings": "Configure swipe behavior in Settings → Player Layout → Mini Player Swipe.",
+  "configureSwipeBehaviorInSettings": "Configure swipe behavior in Cài đặt → Player Layout → Mini Player Swipe.",
   "@configureSwipeBehaviorInSettings": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
@@ -2228,7 +2228,7 @@
   "@configureUsbDacAmpDevices": {
     "description": "lib/features/settings/screens/audio_settings_screen.dart:50"
   },
-  "configureWidgetAppearanceAndShown": "Configure widget appearance and shown controls in Settings → Widgets.",
+  "configureWidgetAppearanceAndShown": "Configure widget appearance and shown controls in Cài đặt → Widgets.",
   "@configureWidgetAppearanceAndShown": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
@@ -2317,7 +2317,7 @@
   "@connectionNoticesDescription": {
     "description": "Description of the connection notice visibility setting"
   },
-  "connectionOk": "Connection OK",
+  "connectionOk": "Connection Đồng ý",
   "@connectionOk": {
     "description": "lib/features/settings/screens/network_server_edit_screen.dart:353"
   },
@@ -2618,7 +2618,7 @@
   "@customizing": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
-  "dedicatedSearchTab": "Dedicated Search tab",
+  "dedicatedSearchTab": "Dedicated Tìm kiếm tab",
   "@dedicatedSearchTab": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
@@ -2658,7 +2658,7 @@
   "@editing": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
-  "enableDisable": "Enable / Disable",
+  "enableDisable": "Bật / Disable",
   "@enableDisable": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
@@ -2713,7 +2713,7 @@
   "@homeScreenWidget": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
-  "ifSearchIsInYour": "If Search is in your nav bar, it searches across songs, albums, and artists simultaneously with grouped results.",
+  "ifSearchIsInYour": "If Tìm kiếm is in your nav bar, it searches across songs, albums, and artists simultaneously with grouped results.",
   "@ifSearchIsInYour": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
@@ -2757,7 +2757,7 @@
   "@longPressOrTapAgain": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
-  "longPressTheNavBar": "Long-press the nav bar, or open Settings → Bottom Bar, to choose which tabs appear and in what order.",
+  "longPressTheNavBar": "Long-press the nav bar, or open Cài đặt → Bottom Bar, to choose which tabs appear and in what order.",
   "@longPressTheNavBar": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
@@ -2825,7 +2825,7 @@
   "@openAPlaylistToReorder": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
-  "openFromTheLyricsEdit": "Open from the lyrics edit icon. Tap \"Set\" as each line plays to time-sync lyrics to the music. Save to persist the sync.",
+  "openFromTheLyricsEdit": "Open from the lyrics edit icon. Tap \"Set\" as each line plays to time-sync lyrics to the music. Lưu to persist the sync.",
   "@openFromTheLyricsEdit": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
@@ -2845,7 +2845,7 @@
   "@openingTheFullPlayer": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
-  "opensTheActionsSheetPlay": "Opens the actions sheet: Play Next, Add to Queue, Add to Playlist, Go to Album, Go to Artist, Share, View Info, or Delete.",
+  "opensTheActionsSheetPlay": "Opens the actions sheet: Play Next, Add to Queue, Add to Playlist, Go to Album, Go to Artist, Share, View Info, or Xóa.",
   "@opensTheActionsSheetPlay": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
@@ -2898,7 +2898,7 @@
   "@selectionMode": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
-  "setACountdownAfterWhich": "Set a countdown after which playback stops. Options: 5, 10, 15, 30, 45, 60 minutes, or end of track.",
+  "setACountdownAfterWhich": "Set a countdown after which playback stops. Tùy chọn: 5, 10, 15, 30, 45, 60 minutes, or end of track.",
   "@setACountdownAfterWhich": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
@@ -3034,7 +3034,7 @@
   "@tapToHideControlsFor": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
-  "theLeftAndRightAction": "The left and right action buttons above the transport row can be customized in Settings → Player Layout → Quick Actions.",
+  "theLeftAndRightAction": "The left and right action buttons above the transport row can be customized in Cài đặt → Player Layout → Quick Actions.",
   "@theLeftAndRightAction": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
@@ -3050,7 +3050,7 @@
   "@theWidgetShowsCurrentTrack": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
-  "thisScreenReopenAnytimeFrom": "This screen. Reopen anytime from Settings → Help & Manual.",
+  "thisScreenReopenAnytimeFrom": "This screen. Reopen anytime from Cài đặt → Trợ giúp & Manual.",
   "@thisScreenReopenAnytimeFrom": {
     "description": "lib/features/manual/data/manual_data.dart"
   },
@@ -3307,7 +3307,7 @@
   "@customFormatIsDisabledInBit": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:281"
   },
-  "customFormatIsUnavailableBecauseAudio": "Custom format is unavailable because Audio Format is disabled in Settings.",
+  "customFormatIsUnavailableBecauseAudio": "Custom format is unavailable because Âm thanh Format is disabled in Cài đặt.",
   "@customFormatIsUnavailableBecauseAudio": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:286"
   },
@@ -3378,7 +3378,7 @@
   "@dapNativeByteGrouping": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:1532"
   },
-  "dark": "Dark",
+  "dark": "Tối",
   "@dark": {
     "description": "lib/features/settings/screens/widget_settings_screen.dart:180"
   },
@@ -3545,11 +3545,11 @@
   "@delays": {
     "description": "lib/features/settings/screens/equalizer_screen.dart:3615"
   },
-  "delete": "Delete",
+  "delete": "Xóa",
   "@delete": {
     "description": "lib/features/playlists/screens/playlists_screen.dart:649"
   },
-  "deleteAndAllSongsAndPlaylists": "Delete \"{arg1}\" and all songs and playlists synced from it? Cached downloads are kept.",
+  "deleteAndAllSongsAndPlaylists": "Xóa \"{arg1}\" and all songs and playlists synced from it? Cached downloads are kept.",
   "@deleteAndAllSongsAndPlaylists": {
     "description": "lib/features/settings/screens/network_server_edit_screen.dart:329",
     "placeholders": {
@@ -3558,39 +3558,39 @@
       }
     }
   },
-  "deleteFile": "Delete File",
+  "deleteFile": "Xóa File",
   "@deleteFile": {
     "description": "lib/features/songs/widgets/song_actions_bottom_sheet.dart:753"
   },
-  "deleteFiles": "Delete Files",
+  "deleteFiles": "Xóa Files",
   "@deleteFiles": {
     "description": "lib/features/songs/screens/songs_screen.dart:1644"
   },
-  "deletePlaylist": "Delete Playlist",
+  "deletePlaylist": "Xóa Playlist",
   "@deletePlaylist": {
     "description": "lib/features/playlists/screens/playlists_screen.dart:328"
   },
-  "deletePreset": "Delete Preset?",
+  "deletePreset": "Xóa Preset?",
   "@deletePreset": {
     "description": "lib/features/settings/screens/equalizer_screen.dart:704"
   },
-  "deleteSelected": "Delete selected",
+  "deleteSelected": "Xóa selected",
   "@deleteSelected": {
     "description": "lib/features/songs/screens/songs_screen.dart:1594"
   },
-  "deleteSong": "Delete Song",
+  "deleteSong": "Xóa Song",
   "@deleteSong": {
     "description": "lib/features/songs/widgets/song_actions_bottom_sheet.dart:197"
   },
-  "deleteSong2": "Delete Song?",
+  "deleteSong2": "Xóa Song?",
   "@deleteSong2": {
     "description": "lib/features/songs/widgets/song_actions_bottom_sheet.dart:718"
   },
-  "deleteSong3": "Delete song",
+  "deleteSong3": "Xóa song",
   "@deleteSong3": {
     "description": "lib/features/songs/widgets/song_actions_bottom_sheet.dart:716"
   },
-  "deleteSongs": "Delete {arg1} songs?",
+  "deleteSongs": "Xóa {arg1} songs?",
   "@deleteSongs": {
     "description": "lib/features/songs/screens/songs_screen.dart:1624",
     "placeholders": {
@@ -3599,11 +3599,11 @@
       }
     }
   },
-  "deleteSongs2": "Delete songs",
+  "deleteSongs2": "Xóa songs",
   "@deleteSongs2": {
     "description": "lib/features/songs/screens/songs_screen.dart:1622"
   },
-  "deleteThisCannotBeUndone": "Delete \"{arg1}\"? This cannot be undone.",
+  "deleteThisCannotBeUndone": "Xóa \"{arg1}\"? This cannot be undone.",
   "@deleteThisCannotBeUndone": {
     "description": "lib/features/settings/screens/equalizer_screen.dart:705",
     "placeholders": {
@@ -3612,7 +3612,7 @@
       }
     }
   },
-  "deleted": "Deleted \"{arg1}\"",
+  "deleted": "Xóad \"{arg1}\"",
   "@deleted": {
     "description": "lib/features/songs/widgets/song_actions_bottom_sheet.dart:829",
     "placeholders": {
@@ -3621,7 +3621,7 @@
       }
     }
   },
-  "deletedSongs": "Deleted {arg1} songs",
+  "deletedSongs": "Xóad {arg1} songs",
   "@deletedSongs": {
     "description": "lib/features/songs/screens/songs_screen.dart:1714",
     "placeholders": {
@@ -3654,7 +3654,7 @@
   "@developerMode": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:359"
   },
-  "developerOptionsIsDisabledEnableIt": "Developer Options is disabled. Enable it via Settings → About phone (tap Build number 7 times), then retry.",
+  "developerOptionsIsDisabledEnableIt": "Developer Tùy chọn is disabled. Bật it via Cài đặt → Giới thiệu phone (tap Build number 7 times), then retry.",
   "@developerOptionsIsDisabledEnableIt": {
     "description": "lib/features/settings/screens/bluetooth_settings_screen.dart:173"
   },
@@ -3674,7 +3674,7 @@
   "@deviceDac": {
     "description": "lib/features/settings/screens/uac2_settings_screen.dart:923"
   },
-  "deviceDacVolume": "Device DAC Volume",
+  "deviceDacVolume": "Device DAC Âm lượng",
   "@deviceDacVolume": {
     "description": "lib/widgets/uac2/uac2_volume_control.dart:163"
   },
@@ -3682,7 +3682,7 @@
   "@deviceDisconnected": {
     "description": "lib/widgets/uac2/uac2_hotplug_monitor.dart:49"
   },
-  "deviceInformation": "Device Information",
+  "deviceInformation": "Device Thông tin",
   "@deviceInformation": {
     "description": "lib/features/settings/screens/uac2_settings_screen.dart:79"
   },
@@ -4023,31 +4023,31 @@
   "@emptyTheLibraryFilesOnDisk": {
     "description": "lib/features/settings/screens/library_settings_screen.dart:2184"
   },
-  "enable": "Enable",
+  "enable": "Bật",
   "@enable": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:1589"
   },
-  "enable432HzTuning": "Enable 432 Hz Tuning?",
+  "enable432HzTuning": "Bật 432 Hz Tuning?",
   "@enable432HzTuning": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:1584"
   },
-  "enableAnimatedTransitionsAndEffects": "Enable animated transitions and effects",
+  "enableAnimatedTransitionsAndEffects": "Bật animated transitions and effects",
   "@enableAnimatedTransitionsAndEffects": {
     "description": "lib/features/settings/screens/interface_settings_screen.dart:88"
   },
-  "enableEqToEdit": "Enable EQ to edit",
+  "enableEqToEdit": "Bật EQ to edit",
   "@enableEqToEdit": {
     "description": "lib/features/settings/screens/equalizer_screen.dart:384"
   },
-  "enableFullLibraryAccess": "Enable Full Library Access",
+  "enableFullLibraryAccess": "Bật Full Library Access",
   "@enableFullLibraryAccess": {
     "description": "lib/features/settings/screens/library_settings_screen.dart:2049"
   },
-  "enableVibrationOnInteractions": "Enable vibration on interactions",
+  "enableVibrationOnInteractions": "Bật vibration on interactions",
   "@enableVibrationOnInteractions": {
     "description": "lib/features/settings/screens/interface_settings_screen.dart:101"
   },
-  "enabled": "Enabled",
+  "enabled": "Bậtd",
   "@enabled": {
     "description": "lib/features/settings/screens/equalizer_screen.dart:1200"
   },
@@ -4125,7 +4125,7 @@
   "@equalizer": {
     "description": "lib/features/player/widgets/player_action_button_row.dart:756"
   },
-  "error": "Error: {error}",
+  "error": "Lỗi: {error}",
   "@error": {
     "description": "lib/features/settings/screens/uac2_settings_screen.dart:226",
     "placeholders": {
@@ -4134,7 +4134,7 @@
       }
     }
   },
-  "error2": "Error: {arg1}",
+  "error2": "Lỗi: {arg1}",
   "@error2": {
     "description": "lib/widgets/uac2/uac2_device_selector.dart:90",
     "placeholders": {
@@ -4143,11 +4143,11 @@
       }
     }
   },
-  "error3": "Error",
+  "error3": "Lỗi",
   "@error3": {
     "description": "lib/features/settings/screens/uac2_settings_screen.dart:909"
   },
-  "errorLoadingCapabilities": "Error loading capabilities: {error}",
+  "errorLoadingCapabilities": "Lỗi loading capabilities: {error}",
   "@errorLoadingCapabilities": {
     "description": "lib/widgets/uac2/uac2_device_capabilities.dart:89",
     "placeholders": {
@@ -4156,11 +4156,11 @@
       }
     }
   },
-  "errorLoadingPlaylists": "Error loading playlists",
+  "errorLoadingPlaylists": "Lỗi loading playlists",
   "@errorLoadingPlaylists": {
     "description": "lib/features/player/widgets/add_to_playlist_sheet.dart:70"
   },
-  "errorLoadingPlaylists2": "Error loading playlists: {error}",
+  "errorLoadingPlaylists2": "Lỗi loading playlists: {error}",
   "@errorLoadingPlaylists2": {
     "description": "lib/features/songs/screens/songs_screen.dart:1435",
     "placeholders": {
@@ -4169,11 +4169,11 @@
       }
     }
   },
-  "errorLoadingPreference": "Error loading preference",
+  "errorLoadingPreference": "Lỗi loading preference",
   "@errorLoadingPreference": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:1198"
   },
-  "errorLoadingSongs": "Error loading songs",
+  "errorLoadingSongs": "Lỗi loading songs",
   "@errorLoadingSongs": {
     "description": "lib/features/songs/screens/songs_screen.dart:1834"
   },
@@ -4310,7 +4310,7 @@
       }
     }
   },
-  "extendedVolume": "Extended Volume",
+  "extendedVolume": "Extended Âm lượng",
   "@extendedVolume": {
     "description": "lib/features/settings/screens/audio_settings_screen.dart:120"
   },
@@ -4512,7 +4512,7 @@
   "@fallback": {
     "description": "lib/features/player/widgets/bit_perfect_indicator.dart:706"
   },
-  "fallbackAudio": "Fallback Audio",
+  "fallbackAudio": "Fallback Âm thanh",
   "@fallbackAudio": {
     "description": "lib/widgets/uac2/uac2_fallback_manager.dart:136"
   },
@@ -4568,7 +4568,7 @@
   "@file": {
     "description": "lib/features/player/widgets/bit_perfect_indicator.dart:909"
   },
-  "fileInformation": "File Information",
+  "fileInformation": "File Thông tin",
   "@fileInformation": {
     "description": "lib/features/songs/screens/metadata_editor_screen.dart:444"
   },
@@ -4716,7 +4716,7 @@
   "@flickLogs": {
     "description": "lib/features/settings/screens/logs_screen.dart:110"
   },
-  "flickNoLongerHasPermissionToEditThisFile": "Flick no longer has permission to edit this file. Re-add its folder in Settings to grant edit access, then try again.",
+  "flickNoLongerHasPermissionToEditThisFile": "Flick no longer has permission to edit this file. Re-add its folder in Cài đặt to grant edit access, then try again.",
   "@flickNoLongerHasPermissionToEditThisFile": {
     "description": "lib/services/metadata_editor_service.dart: user-visible service error"
   },
@@ -4869,7 +4869,7 @@
   "@formatStrategyIsDisabledInBit": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:244"
   },
-  "formatStrategyIsUnavailableBecauseAudio": "Format strategy is unavailable because Audio Format is disabled in Settings.",
+  "formatStrategyIsUnavailableBecauseAudio": "Format strategy is unavailable because Âm thanh Format is disabled in Cài đặt.",
   "@formatStrategyIsUnavailableBecauseAudio": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:249"
   },
@@ -5142,11 +5142,11 @@
   "@held": {
     "description": "lib/features/settings/screens/uac2_settings_screen.dart:715"
   },
-  "help": "Help",
+  "help": "Trợ giúp",
   "@help": {
     "description": "lib/features/settings/screens/settings_screen.dart:230"
   },
-  "helpManual": "Help & Manual",
+  "helpManual": "Trợ giúp & Manual",
   "@helpManual": {
     "description": "lib/features/settings/screens/settings_screen.dart:237"
   },
@@ -5206,11 +5206,11 @@
   "@highPass": {
     "description": "lib/providers/equalizer_provider.dart:35"
   },
-  "highQuality": "Flick Audio Engine",
+  "highQuality": "Flick Âm thanh Engine",
   "@highQuality": {
     "description": "lib/features/menu/screens/menu_screen.dart:497"
   },
-  "highQualityEngine": "Flick Audio Engine",
+  "highQualityEngine": "Flick Âm thanh Engine",
   "@highQualityEngine": {
     "description": "lib/features/menu/screens/menu_screen.dart:390"
   },
@@ -5772,7 +5772,7 @@
   "@landscapeLayoutReset": {
     "description": "Confirmation shown after resetting the landscape orbit layout."
   },
-  "language": "Language",
+  "language": "Ngôn ngữ",
   "@language": {
     "description": "Settings entry label and the title of the language picker."
   },
@@ -5792,7 +5792,7 @@
   "@languageAvailable": {
     "description": "Section header above the language list."
   },
-  "languageSearchHint": "Search languages",
+  "languageSearchHint": "Tìm kiếm languages",
   "@languageSearchHint": {
     "description": "Search field hint and button tooltip in the language picker."
   },
@@ -5958,7 +5958,7 @@
   "@letAndroidNegotiateTheCodecAutomatically": {
     "description": "lib/features/settings/screens/bluetooth_settings_screen.dart:344"
   },
-  "letOboePickTheBestApi": "Let Oboe pick the best API. AAudio first, then OpenSL ES fallback.",
+  "letOboePickTheBestApi": "Let Oboe pick the best API. AÂm thanh first, then OpenSL ES fallback.",
   "@letOboePickTheBestApi": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:662"
   },
@@ -5990,7 +5990,7 @@
   "@licenses": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:659"
   },
-  "light": "Light",
+  "light": "Sáng",
   "@light": {
     "description": "lib/features/settings/screens/widget_settings_screen.dart:166"
   },
@@ -6285,7 +6285,7 @@
   "@lyricsPlus": {
     "description": "lib/features/player/widgets/online_lyrics_search_sheet.dart"
   },
-  "searchingOtherLyricsSources": "Searching other sources…",
+  "searchingOtherLyricsSources": "Tìm kiếming other sources…",
   "@searchingOtherLyricsSources": {
     "description": "Inline progress row shown while additional lyric providers are still loading."
   },
@@ -6360,7 +6360,7 @@
   "@couldNotEmbedLyrics": {
     "description": "lib/features/player/widgets/online_lyrics_search_sheet.dart"
   },
-  "thisSongCannotStoreEmbeddedLyrics": "This song cannot store embedded lyrics. Save a .lrc file instead.",
+  "thisSongCannotStoreEmbeddedLyrics": "This song cannot store embedded lyrics. Lưu a .lrc file instead.",
   "@thisSongCannotStoreEmbeddedLyrics": {
     "description": "lib/features/player/widgets/online_lyrics_search_sheet.dart"
   },
@@ -6376,7 +6376,7 @@
   "@embedWithoutTimings": {
     "description": "lib/features/player/widgets/online_lyrics_search_sheet.dart"
   },
-  "saveLyricsFile": "Save Lyrics File",
+  "saveLyricsFile": "Lưu Lyrics File",
   "@saveLyricsFile": {
     "description": "lib/features/player/widgets/online_lyrics_search_sheet.dart"
   },
@@ -6396,7 +6396,7 @@
   "@lyricsSavingBehavior": {
     "description": "lib/features/settings/screens/settings_screen.dart:172"
   },
-  "lyricsSyncHelp": "Lyrics Sync Help",
+  "lyricsSyncHelp": "Lyrics Sync Trợ giúp",
   "@lyricsSyncHelp": {
     "description": "lib/features/player/screens/lyrics_sync_screen.dart:647"
   },
@@ -6467,7 +6467,7 @@
   "@masterBypassed": {
     "description": "lib/features/settings/screens/equalizer_screen.dart:3273"
   },
-  "matchAudioFilename": "Match Audio Filename",
+  "matchAudioFilename": "Match Âm thanh Filename",
   "@matchAudioFilename": {
     "description": "lib/features/settings/screens/lyrics_settings_screen.dart:25"
   },
@@ -6568,7 +6568,7 @@
   "addArtistNameException": "Add Artist Name",
   "artistNameExceptionHint": "e.g. Tyler, The Creator",
   "noArtistNameExceptions": "No exceptions",
-  "multiArtistLibraryOnly": "These settings only change how Flick groups your library. Audio files are not modified.",
+  "multiArtistLibraryOnly": "These settings only change how Flick groups your library. Âm thanh files are not modified.",
   "resetMultiArtistSettings": "Reset to Defaults",
   "resetMultiArtistSettingsSubtitle": "Restore semicolon grouping and clear custom separators and exceptions.",
   "resetMultiArtistSettingsMessage": "This only resets artist grouping preferences. Your library and audio files are not changed.",
@@ -7395,7 +7395,7 @@
   "@onboardingBrowseTitle": {
     "description": "lib/features/onboarding/screens/onboarding_screen.dart:43"
   },
-  "onboardingLibraryBody": "Find music automatically from your\ndevice library, or choose folders\nyou want Flick to scan.\nYou can change this later in Settings.",
+  "onboardingLibraryBody": "Find music automatically from your\ndevice library, or choose folders\nyou want Flick to scan.\nYou can change this later in Cài đặt.",
   "@onboardingLibraryBody": {
     "description": "lib/features/onboarding/screens/onboarding_screen.dart:38"
   },
@@ -7447,7 +7447,7 @@
   "@openAndroidSettings": {
     "description": "lib/features/recap/screens/replay_studio_screen.dart:407"
   },
-  "openBluetoothCodecSettings": "Open Bluetooth Codec Settings",
+  "openBluetoothCodecSettings": "Open Bluetooth Codec Cài đặt",
   "@openBluetoothCodecSettings": {
     "description": "lib/features/settings/screens/bluetooth_settings_screen.dart:351"
   },
@@ -7939,7 +7939,7 @@
   "@playerMenuEditMetadata": {
     "description": "Full-player song actions sheet; Taglish uses supplied wording."
   },
-  "playerMenuRefreshAlbumArt": "Refresh Motion Art",
+  "playerMenuRefreshAlbumArt": "Làm mới Motion Art",
   "@playerMenuRefreshAlbumArt": {
     "description": "Full-player song actions sheet; Taglish calls this album art."
   },
@@ -8080,11 +8080,11 @@
   "@preloadAudioData": {
     "description": "lib/features/settings/screens/library_settings_screen.dart:1897"
   },
-  "preloadLibraryAudio": "Preload Library Audio",
+  "preloadLibraryAudio": "Preload Library Âm thanh",
   "@preloadLibraryAudio": {
     "description": "lib/features/settings/screens/library_settings_screen.dart:2132"
   },
-  "preloadingAudio": "Preloading Audio",
+  "preloadingAudio": "Preloading Âm thanh",
   "@preloadingAudio": {
     "description": "lib/features/settings/screens/library_settings_screen.dart:785"
   },
@@ -8379,27 +8379,27 @@
   "@recorded": {
     "description": "lib/features/player/widgets/bit_perfect_indicator.dart:869"
   },
-  "refreshAppleMusic": "Refresh Apple Music",
+  "refreshAppleMusic": "Làm mới Apple Music",
   "@refreshAppleMusic": {
     "description": "lib/features/albums/screens/album_detail_screen.dart:365"
   },
-  "refreshDevices": "Refresh Devices",
+  "refreshDevices": "Làm mới Devices",
   "@refreshDevices": {
     "description": "lib/features/settings/screens/uac2_settings_screen.dart:443"
   },
-  "refreshDevices2": "Refresh devices",
+  "refreshDevices2": "Làm mới devices",
   "@refreshDevices2": {
     "description": "lib/widgets/uac2/uac2_device_selector.dart:179"
   },
-  "refreshOutputs": "Refresh outputs",
+  "refreshOutputs": "Làm mới outputs",
   "@refreshOutputs": {
     "description": "lib/features/settings/screens/casting_settings_screen.dart:257"
   },
-  "refreshRate": "Refresh Rate",
+  "refreshRate": "Làm mới Rate",
   "@refreshRate": {
     "description": "lib/features/settings/screens/interface_settings_screen.dart:206"
   },
-  "refreshingAppleMusicData": "Refreshing Apple Music data",
+  "refreshingAppleMusicData": "Làm mớiing Apple Music data",
   "@refreshingAppleMusicData": {
     "description": "lib/features/albums/screens/album_detail_screen.dart:402"
   },
@@ -8964,75 +8964,75 @@
   "@samples": {
     "description": "lib/widgets/alac_conversion_indicator.dart:144"
   },
-  "save": "Save",
+  "save": "Lưu",
   "@save": {
     "description": "lib/features/player/widgets/share/share_bottom_sheet.dart:299"
   },
-  "saveAsText": "Save as text",
+  "saveAsText": "Lưu as text",
   "@saveAsText": {
     "description": "lib/features/settings/screens/logs_screen.dart:325"
   },
-  "saveChanges": "Save Changes",
+  "saveChanges": "Lưu Changes",
   "@saveChanges": {
     "description": "lib/features/songs/screens/metadata_editor_screen.dart:545"
   },
-  "saveConnect": "Save & Connect",
+  "saveConnect": "Lưu & Connect",
   "@saveConnect": {
     "description": "lib/features/settings/widgets/lastfm_settings_tile.dart:656"
   },
-  "saveCreatesAnLrcFileIf": "Save creates an `.lrc` file. If some lines are not stamped yet, Flick fills their times automatically so the file stays usable. Lines with fully stamped words export with per-word karaoke timing.",
+  "saveCreatesAnLrcFileIf": "Lưu creates an `.lrc` file. If some lines are not stamped yet, Flick fills their times automatically so the file stays usable. Lines with fully stamped words export with per-word karaoke timing.",
   "@saveCreatesAnLrcFileIf": {
     "description": "lib/features/player/screens/lyrics_sync_screen.dart:2040"
   },
-  "saveCurrentAsPreset": "Save current as preset",
+  "saveCurrentAsPreset": "Lưu current as preset",
   "@saveCurrentAsPreset": {
     "description": "lib/features/settings/screens/equalizer_screen.dart:737"
   },
-  "saveCustomizeReplay": "Save / customize Replay",
+  "saveCustomizeReplay": "Lưu / customize Replay",
   "@saveCustomizeReplay": {
     "description": "lib/features/recap/screens/listening_recap_screen.dart:221"
   },
-  "saveInFlick": "Save in Flick",
+  "saveInFlick": "Lưu in Flick",
   "@saveInFlick": {
     "description": "lib/features/player/screens/lyrics_sync_screen.dart:503"
   },
-  "saveLogs": "Save logs",
+  "saveLogs": "Lưu logs",
   "@saveLogs": {
     "description": "lib/features/settings/screens/logs_screen.dart:207"
   },
-  "saveLrcFile": "Save LRC File",
+  "saveLrcFile": "Lưu LRC File",
   "@saveLrcFile": {
     "description": "lib/features/player/screens/lyrics_sync_screen.dart:490"
   },
-  "saveLrcFile2": "Save LRC file",
+  "saveLrcFile2": "Lưu LRC file",
   "@saveLrcFile2": {
     "description": "lib/features/player/screens/lyrics_sync_screen.dart:525"
   },
-  "saveLyrics": "Save Lyrics",
+  "saveLyrics": "Lưu Lyrics",
   "@saveLyrics": {
     "description": "lib/features/player/widgets/online_lyrics_search_sheet.dart:1184"
   },
-  "savePng": "Save PNG",
+  "savePng": "Lưu PNG",
   "@savePng": {
     "description": "lib/features/recap/screens/replay_studio_screen.dart:756"
   },
-  "savePreset": "Save Preset",
+  "savePreset": "Lưu Preset",
   "@savePreset": {
     "description": "lib/features/settings/screens/equalizer_screen.dart:437"
   },
-  "saveTheCurrentEqAsJson": "Save the current EQ as JSON or TXT",
+  "saveTheCurrentEqAsJson": "Lưu the current EQ as JSON or TXT",
   "@saveTheCurrentEqAsJson": {
     "description": "lib/features/settings/screens/equalizer_screen.dart:752"
   },
-  "saved": "Saved",
+  "saved": "Lưud",
   "@saved": {
     "description": "lib/features/settings/screens/logs_screen.dart:217"
   },
-  "savedAgain": "Saved · again",
+  "savedAgain": "Lưud · again",
   "@savedAgain": {
     "description": "lib/features/recap/screens/replay_studio_screen.dart:755"
   },
-  "savedAndVerified": "Saved and verified",
+  "savedAndVerified": "Lưud and verified",
   "@savedAndVerified": {
     "description": "lib/features/songs/screens/metadata_editor_screen.dart:187"
   },
@@ -9045,27 +9045,27 @@
       }
     }
   },
-  "savedLyricsAndLinkedThemTo": "Saved lyrics and linked them to this song.",
+  "savedLyricsAndLinkedThemTo": "Lưud lyrics and linked them to this song.",
   "@savedLyricsAndLinkedThemTo": {
     "description": "lib/features/player/screens/lyrics_sync_screen.dart:557"
   },
-  "savedLyricsBesideTheSongAs": "Saved lyrics beside the song as an `.lrc` file.",
+  "savedLyricsBesideTheSongAs": "Lưud lyrics beside the song as an `.lrc` file.",
   "@savedLyricsBesideTheSongAs": {
     "description": "lib/features/player/screens/lyrics_sync_screen.dart:556"
   },
-  "savedLyricsToTheChosenLocation": "Saved lyrics to the chosen location.",
+  "savedLyricsToTheChosenLocation": "Lưud lyrics to the chosen location.",
   "@savedLyricsToTheChosenLocation": {
     "description": "lib/features/player/screens/lyrics_sync_screen.dart:554"
   },
-  "savedPlaylistsAndQuickJumpsInto": "Saved playlists and quick jumps into your library organization.",
+  "savedPlaylistsAndQuickJumpsInto": "Lưud playlists and quick jumps into your library organization.",
   "@savedPlaylistsAndQuickJumpsInto": {
     "description": "lib/features/menu/screens/menu_screen.dart:975"
   },
-  "savedToGallery": "Saved to gallery",
+  "savedToGallery": "Lưud to gallery",
   "@savedToGallery": {
     "description": "lib/features/player/widgets/share/share_bottom_sheet.dart:163"
   },
-  "savedToNNNshareIt": "Saved to:\n{path}\n\nShare it now?",
+  "savedToNNNshareIt": "Lưud to:\n{path}\n\nShare it now?",
   "@savedToNNNshareIt": {
     "description": "lib/features/settings/screens/logs_screen.dart:218",
     "placeholders": {
@@ -9083,7 +9083,7 @@
       }
     }
   },
-  "savedVerificationPending": "Saved (verification pending)",
+  "savedVerificationPending": "Lưud (verification pending)",
   "@savedVerificationPending": {
     "description": "lib/features/songs/screens/metadata_editor_screen.dart:195"
   },
@@ -9195,7 +9195,7 @@
   "@scanningForDuplicates": {
     "description": "lib/features/settings/screens/duplicate_cleaner_screen.dart:142"
   },
-  "scanningSettings": "Scanning Settings",
+  "scanningSettings": "Scanning Cài đặt",
   "@scanningSettings": {
     "description": "lib/features/settings/screens/library_settings_screen.dart:1775"
   },
@@ -9228,27 +9228,27 @@
   "@seamlessTransitionBetweenTracks": {
     "description": "lib/features/settings/screens/playback_display_settings_screen.dart:275"
   },
-  "search": "Search",
+  "search": "Tìm kiếm",
   "@search": {
     "description": "lib/providers/tutorial_provider.dart:21"
   },
-  "searchAgain": "Search Again",
+  "searchAgain": "Tìm kiếm Again",
   "@searchAgain": {
     "description": "lib/features/albums/widgets/identify_album_sheet.dart:241"
   },
-  "searchArtistTitle": "Search artist + title...",
+  "searchArtistTitle": "Tìm kiếm artist + title...",
   "@searchArtistTitle": {
     "description": "lib/features/player/widgets/online_lyrics_search_sheet.dart:618"
   },
-  "searchArtists": "Search artists...",
+  "searchArtists": "Tìm kiếm artists...",
   "@searchArtists": {
     "description": "lib/features/artists/screens/artists_screen.dart:297"
   },
-  "searchFailed": "Search failed",
+  "searchFailed": "Tìm kiếm failed",
   "@searchFailed": {
     "description": "lib/features/songs/widgets/album_art_picker_bottom_sheet.dart:479"
   },
-  "searchFailed2": "Search failed: {e}",
+  "searchFailed2": "Tìm kiếm failed: {e}",
   "@searchFailed2": {
     "description": "lib/features/search/screens/search_screen.dart:220",
     "placeholders": {
@@ -9257,11 +9257,11 @@
       }
     }
   },
-  "searchHeadphones": "Search headphones…",
+  "searchHeadphones": "Tìm kiếm headphones…",
   "@searchHeadphones": {
     "description": "lib/features/settings/screens/widgets/autoeq_search_sheet.dart:233"
   },
-  "searchModelCount": "Search {count, plural, =1{{count} model} other{{count} models}}…",
+  "searchModelCount": "Tìm kiếm {count, plural, =1{{count} model} other{{count} models}}…",
   "@searchModelCount": {
     "description": "lib/features/settings/screens/widgets/autoeq_search_sheet.dart:233",
     "placeholders": {
@@ -9270,59 +9270,59 @@
       }
     }
   },
-  "searchOnline": "Search Online",
+  "searchOnline": "Tìm kiếm Online",
   "@searchOnline": {
     "description": "lib/features/player/widgets/inline_lyrics_panel.dart:219"
   },
-  "searchOnline2": "Search online",
+  "searchOnline2": "Tìm kiếm online",
   "@searchOnline2": {
     "description": "lib/features/settings/screens/widgets/autoeq_search_sheet.dart:414"
   },
-  "searchOnlineCreateYourOwnSynced": "Search online, create your own synced lyrics, or import an existing file.",
+  "searchOnlineCreateYourOwnSynced": "Tìm kiếm online, create your own synced lyrics, or import an existing file.",
   "@searchOnlineCreateYourOwnSynced": {
     "description": "lib/features/player/widgets/inline_lyrics_panel.dart:424"
   },
-  "searchOnlineLyrics": "Search Online Lyrics",
+  "searchOnlineLyrics": "Tìm kiếm Online Lyrics",
   "@searchOnlineLyrics": {
     "description": "lib/features/player/widgets/online_lyrics_search_sheet.dart:277"
   },
-  "searchPlayback": "Search Playback",
+  "searchPlayback": "Tìm kiếm Playback",
   "@searchPlayback": {
     "description": "lib/features/settings/screens/interface_settings_screen.dart:247"
   },
-  "searchResults": "Search Results",
+  "searchResults": "Tìm kiếm Results",
   "@searchResults": {
     "description": "lib/features/settings/screens/interface_settings_screen.dart:252"
   },
-  "searchSongsArtists": "Search songs, artists...",
+  "searchSongsArtists": "Tìm kiếm songs, artists...",
   "@searchSongsArtists": {
     "description": "lib/features/songs/screens/songs_screen.dart:206"
   },
-  "searchSongsArtistsAlbums": "Search songs, artists, albums...",
+  "searchSongsArtistsAlbums": "Tìm kiếm songs, artists, albums...",
   "@searchSongsArtistsAlbums": {
     "description": "lib/features/search/screens/search_screen.dart:138"
   },
-  "searchTheManual": "Search the manual...",
+  "searchTheManual": "Tìm kiếm the manual...",
   "@searchTheManual": {
     "description": "lib/features/manual/screens/manual_screen.dart:198"
   },
-  "searchSettings": "Search settings…",
+  "searchSettings": "Tìm kiếm settings…",
   "@searchSettings": {
     "description": "Search field on the main settings page"
   },
-  "searchYourLibrary": "Search your library",
+  "searchYourLibrary": "Tìm kiếm your library",
   "@searchYourLibrary": {
     "description": "lib/features/search/screens/search_screen.dart:240"
   },
-  "searching": "Searching…",
+  "searching": "Tìm kiếming…",
   "@searching": {
     "description": "lib/features/settings/screens/casting_settings_screen.dart:75"
   },
-  "searchingOnline": "Searching online",
+  "searchingOnline": "Tìm kiếming online",
   "@searchingOnline": {
     "description": "lib/features/songs/widgets/album_art_picker_bottom_sheet.dart:469"
   },
-  "searchingTheLocalNetwork": "Searching the local network…",
+  "searchingTheLocalNetwork": "Tìm kiếming the local network…",
   "@searchingTheLocalNetwork": {
     "description": "lib/features/settings/screens/casting_settings_screen.dart:205"
   },
@@ -9355,7 +9355,7 @@
   "@selectAFolderToScan": {
     "description": "lib/features/settings/screens/library_settings_screen.dart:2118"
   },
-  "selectALineAndEdit": "1. Select a line and edit its timestamp directly, or use \"Use Current Time\".\n2. In the word timeline, drag a boundary to stretch or shrink the segment before it — edits snap to 10ms.\n3. Tap letters in the inspector to split a word into separately timed syllables (slow-then-fast pacing), then drag their boundaries.\n4. Drag the last boundary (or use Length ±) to retime the next line. Use Auto-fill to seed evenly spaced words.\n5. Use the shift controls to move all stamped lyrics together.\n6. Save to generate the final `.lrc` file.",
+  "selectALineAndEdit": "1. Select a line and edit its timestamp directly, or use \"Use Current Time\".\n2. In the word timeline, drag a boundary to stretch or shrink the segment before it — edits snap to 10ms.\n3. Tap letters in the inspector to split a word into separately timed syllables (slow-then-fast pacing), then drag their boundaries.\n4. Drag the last boundary (or use Length ±) to retime the next line. Use Auto-fill to seed evenly spaced words.\n5. Use the shift controls to move all stamped lyrics together.\n6. Lưu to generate the final `.lrc` file.",
   "@selectALineAndEdit": {
     "description": "lib/features/player/screens/lyrics_sync_screen.dart:694"
   },
@@ -9441,7 +9441,7 @@
   "@allowInsecureHttp": {
     "description": "lib/features/settings/screens/network_server_edit_screen.dart"
   },
-  "allowInsecureHttpDescription": "Credentials are sent unencrypted. Enable only for a trusted LAN server.",
+  "allowInsecureHttpDescription": "Credentials are sent unencrypted. Bật only for a trusted LAN server.",
   "@allowInsecureHttpDescription": {
     "description": "lib/features/settings/screens/network_server_edit_screen.dart"
   },
@@ -9483,11 +9483,11 @@
   "@credentialStorageSaveFailed": {
     "description": "lib/services/sources/network_credential_store.dart"
   },
-  "credentialStorageDecryptFailed": "Stored credentials could not be decrypted on this device. Re-enter them in Settings > Network sources.",
+  "credentialStorageDecryptFailed": "Stored credentials could not be decrypted on this device. Re-enter them in Cài đặt > Network sources.",
   "@credentialStorageDecryptFailed": {
     "description": "lib/services/sources/network_credential_store.dart"
   },
-  "credentialStorageUnreadable": "Stored credentials are unreadable. Re-enter them in Settings > Network sources.",
+  "credentialStorageUnreadable": "Stored credentials are unreadable. Re-enter them in Cài đặt > Network sources.",
   "@credentialStorageUnreadable": {
     "description": "lib/services/sources/network_credential_store.dart"
   },
@@ -9500,7 +9500,7 @@
       }
     }
   },
-  "credentialMissing": "Credentials for {label} are missing. Re-enter them in Settings > Network sources.",
+  "credentialMissing": "Credentials for {label} are missing. Re-enter them in Cài đặt > Network sources.",
   "@credentialMissing": {
     "description": "lib/services/sources/network_credential_store.dart",
     "placeholders": {
@@ -9529,7 +9529,7 @@
   "@setToNow": {
     "description": "lib/features/player/screens/lyrics_sync_screen.dart:1589"
   },
-  "settings": "Settings",
+  "settings": "Cài đặt",
   "@settings": {
     "description": "lib/features/recap/screens/listening_recap_screen.dart:166"
   },
@@ -9901,7 +9901,7 @@
   "@signalRecordingUnavailable": {
     "description": "lib/features/player/widgets/audio_signal_report.dart"
   },
-  "signalRipDescription": "Information from the rip log, not a stage of the current playback path.",
+  "signalRipDescription": "Thông tin from the rip log, not a stage of the current playback path.",
   "@signalRipDescription": {
     "description": "lib/features/player/widgets/audio_signal_report.dart"
   },
@@ -10394,7 +10394,7 @@
   "@sortBy": {
     "description": "lib/features/songs/screens/songs_screen.dart:2878"
   },
-  "startupTab": "Startup tab",
+  "startupTab": "Bắt đầuup tab",
   "@startupTab": {
     "description": "Settings row that chooses which tab opens when the app starts."
   },
@@ -10478,27 +10478,27 @@
   "@starlightSerenade": {
     "description": "lib/models/song.dart:321"
   },
-  "start": "Start",
+  "start": "Bắt đầu",
   "@start": {
     "description": "lib/features/player/screens/lyrics_sync_screen.dart:1816"
   },
-  "startAtNow": "Start at Now",
+  "startAtNow": "Bắt đầu at Now",
   "@startAtNow": {
     "description": "lib/features/player/screens/lyrics_sync_screen.dart:1871"
   },
-  "startBuildingYourHome": "Start Building Your Home",
+  "startBuildingYourHome": "Bắt đầu Building Your Home",
   "@startBuildingYourHome": {
     "description": "lib/features/menu/screens/menu_screen.dart:1311"
   },
-  "startPlayingToPopulateThisSpace": "Start playing to populate this space",
+  "startPlayingToPopulateThisSpace": "Bắt đầu playing to populate this space",
   "@startPlayingToPopulateThisSpace": {
     "description": "lib/features/menu/screens/menu_screen.dart:2339"
   },
-  "startStreaming": "Start Streaming",
+  "startStreaming": "Bắt đầu Streaming",
   "@startStreaming": {
     "description": "lib/widgets/uac2/uac2_stream_config.dart:207"
   },
-  "startedPresetDownload": "Started preset download.",
+  "startedPresetDownload": "Bắt đầued preset download.",
   "@startedPresetDownload": {
     "description": "lib/features/settings/screens/equalizer_screen.dart:634"
   },
@@ -10518,31 +10518,31 @@
   "@stereo": {
     "description": "lib/features/player/widgets/bit_perfect_indicator.dart:621"
   },
-  "stop": "Stop",
+  "stop": "Dừng",
   "@stop": {
     "description": "lib/features/settings/screens/library_settings_screen.dart:1399"
   },
-  "stopAtTheEndOfThe": "Stop at the end of the current list",
+  "stopAtTheEndOfThe": "Dừng at the end of the current list",
   "@stopAtTheEndOfThe": {
     "description": "lib/features/settings/screens/queue_settings_screen.dart:51"
   },
-  "stopCasting": "Stop Casting",
+  "stopCasting": "Dừng Casting",
   "@stopCasting": {
     "description": "lib/features/settings/screens/casting_settings_screen.dart:112"
   },
-  "stopStreaming": "Stop Streaming",
+  "stopStreaming": "Dừng Streaming",
   "@stopStreaming": {
     "description": "lib/widgets/uac2/uac2_stream_config.dart:207"
   },
-  "stopUsbOnQuit": "Stop USB on Quit",
+  "stopUsbOnQuit": "Dừng USB on Quit",
   "@stopUsbOnQuit": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:539"
   },
-  "stopWhenTheQueueEnds": "Stop when the queue ends",
+  "stopWhenTheQueueEnds": "Dừng when the queue ends",
   "@stopWhenTheQueueEnds": {
     "description": "lib/features/settings/screens/queue_settings_screen.dart:76"
   },
-  "stoppingIn": "Stopping in {arg1}",
+  "stoppingIn": "Dừngping in {arg1}",
   "@stoppingIn": {
     "description": "lib/features/player/widgets/sleep_timer_bottom_sheet.dart:113",
     "placeholders": {
@@ -10563,7 +10563,7 @@
   "@storagePermissionRequiredForRecap": {
     "description": "l10n pass: user-visible service error"
   },
-  "storagePermissions": "Storage Permissions",
+  "storagePermissions": "Storage Quyền",
   "@storagePermissions": {
     "description": "lib/features/settings/screens/privacy_policy_screen.dart:49"
   },
@@ -10808,7 +10808,7 @@
   "@tapChipsToFilterCategories": {
     "description": "lib/features/search/screens/search_screen.dart:258"
   },
-  "tapEditTextTopRight": "1. Tap \"Edit Text\" (top right) and paste the lyrics — one line per row.\n2. Play the song.\n3. Pick the current line in the Lines list.\n4. Tap \"Stamp & Next\" when you hear that line.\n5. Save when done.",
+  "tapEditTextTopRight": "1. Tap \"Edit Text\" (top right) and paste the lyrics — one line per row.\n2. Play the song.\n3. Pick the current line in the Lines list.\n4. Tap \"Stamp & Next\" when you hear that line.\n5. Lưu when done.",
   "@tapEditTextTopRight": {
     "description": "lib/features/player/screens/lyrics_sync_screen.dart:661"
   },
@@ -10883,7 +10883,7 @@
   "@theAppDoesNotKnowinglyCollect": {
     "description": "lib/features/settings/screens/privacy_policy_screen.dart:81"
   },
-  "theAppQueriesPublicApisMusicbrainz": "The app queries public APIs (MusicBrainz/Cover Art Archive, iTunes/Apple Music, Deezer, LRCLib, lyrics.ovh, and Better Lyrics) to find album art, metadata, and lyrics. Searches use local music metadata, and downloaded content is cached locally.",
+  "theAppQueriesPublicApisMusicbrainz": "The app queries public APIs (MusicBrainz/Cover Art Archive, iTunes/Apple Music, Deezer, LRCLib, lyrics.ovh, and Better Lyrics) to find album art, metadata, and lyrics. Tìm kiếmes use local music metadata, and downloaded content is cached locally.",
   "@theAppQueriesPublicApisMusicbrainz": {
     "description": "lib/features/settings/screens/privacy_policy_screen.dart:66"
   },
@@ -11620,23 +11620,23 @@
   "@urbanEchoes": {
     "description": "lib/models/song.dart:330"
   },
-  "usbAudioClass20Devices": "USB Audio Class 2.0 devices (external DACs/AMPs) are accessed locally for bit-perfect audio playback. No USB device information is transmitted externally.",
+  "usbAudioClass20Devices": "USB Âm thanh Class 2.0 devices (external DACs/AMPs) are accessed locally for bit-perfect audio playback. No USB device information is transmitted externally.",
   "@usbAudioClass20Devices": {
     "description": "lib/features/settings/screens/privacy_policy_screen.dart:56"
   },
-  "usbAudioDevice": "USB Audio Device",
+  "usbAudioDevice": "USB Âm thanh Device",
   "@usbAudioDevice": {
     "description": "lib/widgets/uac2/uac2_device_selector.dart:36"
   },
-  "usbAudioDevices": "USB Audio Devices",
+  "usbAudioDevices": "USB Âm thanh Devices",
   "@usbAudioDevices": {
     "description": "lib/features/settings/screens/uac2_settings_screen.dart:66"
   },
-  "usbAudioError": "USB Audio Error",
+  "usbAudioError": "USB Âm thanh Lỗi",
   "@usbAudioError": {
     "description": "lib/widgets/uac2/uac2_error_notification.dart:55"
   },
-  "usbAudioUac2": "USB Audio (UAC2)",
+  "usbAudioUac2": "USB Âm thanh (UAC2)",
   "@usbAudioUac2": {
     "description": "lib/features/settings/screens/audio_settings_screen.dart:49"
   },
@@ -11656,7 +11656,7 @@
   "@usbNotConnected": {
     "description": "lib/features/folders/screens/folders_screen.dart:781"
   },
-  "usbRouteVolume": "USB Route Volume",
+  "usbRouteVolume": "USB Route Âm lượng",
   "@usbRouteVolume": {
     "description": "lib/widgets/uac2/uac2_volume_control.dart:162"
   },
@@ -11664,15 +11664,15 @@
   "@usbStorageNotConnected": {
     "description": "lib/features/settings/screens/library_settings_screen.dart:1244"
   },
-  "usbVolume": "USB Volume",
+  "usbVolume": "USB Âm lượng",
   "@usbVolume": {
     "description": "lib/features/player/widgets/player_action_button_row.dart:726"
   },
-  "usbVolumeInSettings": "USB Volume in Settings",
+  "usbVolumeInSettings": "USB Âm lượng in Cài đặt",
   "@usbVolumeInSettings": {
     "description": "lib/features/settings/screens/ui_customization_settings_screen.dart:125"
   },
-  "usbVolumeOnHome": "USB Volume on Home",
+  "usbVolumeOnHome": "USB Âm lượng on Home",
   "@usbVolumeOnHome": {
     "description": "lib/features/settings/screens/ui_customization_settings_screen.dart:113"
   },
@@ -11680,7 +11680,7 @@
   "@useAFixed48khz16bitOutput": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:1250"
   },
-  "useAaudioDirectlyLowestLatencyOn": "Use AAudio directly. Lowest latency on Android 8.1 and newer.",
+  "useAaudioDirectlyLowestLatencyOn": "Use AÂm thanh directly. Lowest latency on Android 8.1 and newer.",
   "@useAaudioDirectlyLowestLatencyOn": {
     "description": "lib/features/settings/screens/uac2_preferences_screen.dart:682"
   },
@@ -11700,7 +11700,7 @@
   "@useExistingFile": {
     "description": "lib/features/player/widgets/inline_lyrics_panel.dart:214"
   },
-  "useExistingFileInTheLyrics": "- \"Use Existing File\" in the lyrics panel links an `.lrc`, `.txt`, or `.xml` file.\n- If some lines are not stamped, Flick fills their times automatically.\n- Save writes beside the song when possible, otherwise Flick stores a linked copy.",
+  "useExistingFileInTheLyrics": "- \"Use Existing File\" in the lyrics panel links an `.lrc`, `.txt`, or `.xml` file.\n- If some lines are not stamped, Flick fills their times automatically.\n- Lưu writes beside the song when possible, otherwise Flick stores a linked copy.",
   "@useExistingFileInTheLyrics": {
     "description": "lib/features/player/screens/lyrics_sync_screen.dart:712"
   },
@@ -11790,7 +11790,7 @@
   "@verified": {
     "description": "lib/features/player/widgets/bit_perfect_indicator.dart:704"
   },
-  "version": "Version {kAppVersion}",
+  "version": "Phiên bản {kAppPhiên bản}",
   "@version": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:454",
     "placeholders": {
@@ -11799,7 +11799,7 @@
       }
     }
   },
-  "version2": "Version {arg1}",
+  "version2": "Phiên bản {arg1}",
   "@version2": {
     "description": "lib/features/whats_new/widgets/whats_new_bottom_sheet.dart:126",
     "placeholders": {
@@ -11849,20 +11849,20 @@
     "description": "lib/features/settings/screens/bottom_bar_settings_screen.dart:36"
   },
   "visualizerAlbumColorsDescription": "Follow the album cover colors; monochrome when unavailable",
-  "visualizerAnimationsOffApp": "Animations are off in Flick. Turn them on in Settings → Interface → Animations to animate the visualizer.",
+  "visualizerAnimationsOffApp": "Animations are off in Flick. Turn them on in Cài đặt → Interface → Animations to animate the visualizer.",
   "visualizerAnimationsOffSystem": "“Remove animations” is on in Android accessibility settings. The visualizer stays still until animations are turned back on.",
   "visualizerAnimationsOffTitle": "Visualizer is paused",
   "visualizerUnavailableBitPerfectTitle": "Visualizer unavailable in bit-perfect mode",
-  "visualizerUnavailableBitPerfectBody": "Bit-perfect mode bypasses processing on the direct USB path, so there is no processed stream to analyze. Switch to the Flick Audio Engine to use the live visualizer.",
-  "visualizerSwitchToHighQuality": "Switch to Flick Audio Engine",
+  "visualizerUnavailableBitPerfectBody": "Bit-perfect mode bypasses processing on the direct USB path, so there is no processed stream to analyze. Switch to the Flick Âm thanh Engine to use the live visualizer.",
+  "visualizerSwitchToHighQuality": "Switch to Flick Âm thanh Engine",
   "visualizerKeepBitPerfect": "Keep bit-perfect",
   "visualizerSourceLiveFft": "Source: Live FFT (Rust)",
-  "visualizerSourceRustBody": "Computed from the Flick Audio Engine PCM stream. No microphone permission is needed.",
+  "visualizerSourceRustBody": "Computed from the Flick Âm thanh Engine PCM stream. No microphone permission is needed.",
   "visualizerSourceLiveAndroid": "Source: Live (Android)",
   "visualizerSourceUnavailable": "Source: Unavailable",
   "visualizerSourceDsdUnavailable": "Source: Unavailable for DSD",
   "visualizerStandardMicTitle": "Microphone permission needed",
-  "visualizerStandardMicBody": "Android's visualizer reads the Standard Engine's output mix. Flick does not record or store audio. The Flick Audio Engine uses Flick's own FFT and does not need this permission.",
+  "visualizerStandardMicBody": "Android's visualizer reads the Standard Engine's output mix. Flick does not record or store audio. The Flick Âm thanh Engine uses Flick's own FFT and does not need this permission.",
   "visualizerUnavailableDsdTitle": "Visualizer unavailable for DSD",
   "visualizerUnavailableDsdBody": "Native and DoP DSD are sent directly to your DAC, so there is no PCM stream to analyze. The visualizer returns for PCM tracks.",
   "visualizerPermissionDenied": "Microphone permission was denied. Android's visualizer cannot read the Standard Engine output without it.",
@@ -11879,23 +11879,23 @@
   "@visuals": {
     "description": "lib/features/settings/screens/orbit_settings_screen.dart:174"
   },
-  "volume": "Volume",
+  "volume": "Âm lượng",
   "@volume": {
     "description": "lib/features/player/widgets/bit_perfect_indicator.dart:646"
   },
-  "volumeControl": "Volume Control",
+  "volumeControl": "Âm lượng Control",
   "@volumeControl": {
     "description": "lib/features/settings/screens/uac2_settings_screen.dart:95"
   },
-  "volumeDipsWhileNotificationSoundsPlay": "Volume dips while notification sounds play",
+  "volumeDipsWhileNotificationSoundsPlay": "Âm lượng dips while notification sounds play",
   "@volumeDipsWhileNotificationSoundsPlay": {
     "description": "lib/features/settings/screens/playback_display_settings_screen.dart:245"
   },
-  "volumeIsFixedWhileBitPerfect": "Volume is fixed during bit-perfect passthrough because USB hardware volume is unavailable in Flick. Use the device controls, or play PCM with bit-perfect disabled for software volume.",
+  "volumeIsFixedWhileBitPerfect": "Âm lượng is fixed during bit-perfect passthrough because USB hardware volume is unavailable in Flick. Use the device controls, or play PCM with bit-perfect disabled for software volume.",
   "@volumeIsFixedWhileBitPerfect": {
     "description": "lib/features/player/widgets/volume_bottom_sheet.dart:112"
   },
-  "volumeIsFixedWhileBitPerfect2": "Volume is fixed during bit-perfect passthrough because USB hardware volume is unavailable in Flick. Use the device controls, or play PCM with bit-perfect disabled for software volume.",
+  "volumeIsFixedWhileBitPerfect2": "Âm lượng is fixed during bit-perfect passthrough because USB hardware volume is unavailable in Flick. Use the device controls, or play PCM with bit-perfect disabled for software volume.",
   "@volumeIsFixedWhileBitPerfect2": {
     "description": "lib/widgets/uac2/uac2_volume_control.dart:236"
   },
@@ -11975,7 +11975,7 @@
       }
     }
   },
-  "weLlKeepYourCheckedVersion": "We’ll keep your {kept, plural, =1{{kept} checked version} other{{kept} checked versions}} and remove the other {removed, plural, =1{{removed} copy} other{{removed} copies}} from your library. Audio files on disk are not deleted.",
+  "weLlKeepYourCheckedVersion": "We’ll keep your {kept, plural, =1{{kept} checked version} other{{kept} checked versions}} and remove the other {removed, plural, =1{{removed} copy} other{{removed} copies}} from your library. Âm thanh files on disk are not deleted.",
   "@weLlKeepYourCheckedVersion": {
     "description": "lib/features/settings/screens/duplicate_cleaner_screen.dart:878",
     "placeholders": {
@@ -12197,7 +12197,7 @@
   "@youAlreadyHaveTheLatestPlay": {
     "description": "lib/features/settings/screens/app_info_settings_screen.dart:167"
   },
-  "youCanAlsoChangeTheCodec": "You can also change the codec in Android Developer Options under \"Bluetooth Audio Codec\".",
+  "youCanAlsoChangeTheCodec": "You can also change the codec in Android Developer Tùy chọn under \"Bluetooth Âm thanh Codec\".",
   "@youCanAlsoChangeTheCodec": {
     "description": "lib/features/settings/screens/bluetooth_settings_screen.dart:612"
   },
@@ -12367,7 +12367,7 @@
   "@yourYearlyRecapFillsInAs": {
     "description": "lib/data/repositories/recently_played_repository.dart:39"
   },
-  "audioAnalysis": "Audio Analysis",
+  "audioAnalysis": "Âm thanh Analysis",
   "@audioAnalysis": {
     "description": "lib/features/player/widgets/audio_analysis_sheet.dart"
   },
@@ -12387,7 +12387,7 @@
   "@audioAnalysisAnalyzing": {
     "description": "lib/features/player/widgets/audio_analysis_sheet.dart"
   },
-  "audioAnalysisCancel": "Cancel",
+  "audioAnalysisCancel": "Hủy",
   "@audioAnalysisCancel": {
     "description": "lib/features/player/widgets/audio_analysis_sheet.dart"
   },
@@ -12661,7 +12661,7 @@
   "@networkLibraryHeading": {
     "description": "lib/features/settings/screens/network_sources_screen.dart"
   },
-  "networkLibraryBody": "Sync copies song details and artwork to this phone. Audio stays on your server and plays over the network.",
+  "networkLibraryBody": "Sync copies song details and artwork to this phone. Âm thanh stays on your server and plays over the network.",
   "@networkLibraryBody": {
     "description": "lib/features/settings/screens/network_sources_screen.dart"
   },
@@ -12729,7 +12729,7 @@
   "@castDownloadBody": {
     "description": "lib/features/settings/screens/casting_settings_screen.dart"
   },
-  "castStopHeading": "Stopping",
+  "castStopHeading": "Dừngping",
   "@castStopHeading": {
     "description": "lib/features/settings/screens/casting_settings_screen.dart"
   },
@@ -12789,7 +12789,7 @@
   "@integrationsDiscordHeading": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
-  "integrationsDiscordBody": "While playback is active, Flick sends Discord your current track, artist, album, and album art, plus a live elapsed timer. If the album art is stored only on your device, Flick looks the album up on the public Apple iTunes Search API. Nothing is sent until you turn this on.",
+  "integrationsDiscordBody": "While playback is active, Flick sends Discord your current track, artist, album, and album art, plus a live elapsed timer. If the album art is stored only on your device, Flick looks the album up on the public Apple iTunes Tìm kiếm API. Nothing is sent until you turn this on.",
   "@integrationsDiscordBody": {
     "description": "lib/features/settings/screens/integrations_settings_screen.dart"
   },
@@ -12813,11 +12813,11 @@
   "@networkIntegrationsBody": {
     "description": "lib/features/settings/screens/privacy_policy_screen.dart"
   },
-  "otherDevicePermissions": "Other Device Permissions",
+  "otherDevicePermissions": "Other Device Quyền",
   "@otherDevicePermissions": {
     "description": "lib/features/settings/screens/privacy_policy_screen.dart"
   },
-  "otherDevicePermissionsBody": "Notifications and foreground services keep playback running and show controls. Bluetooth access reports connected devices and codecs. Overlay permission powers the floating mini-player. Microphone permission is used only for the visualizer and opt-in App Router playback capture, never to record from the microphone. Media projection is used only for opt-in App Router capture. You can deny optional permissions, though some features will be unavailable.",
+  "otherDevicePermissionsBody": "Notifications and foreground services keep playback running and show controls. Bluetooth access reports connected devices and codecs. Overlay permission powers the floating mini-player. Microphone permission is used only for the visualizer and opt-in Bộ định tuyến ứng dụng playback capture, never to record from the microphone. Media projection is used only for opt-in Bộ định tuyến ứng dụng capture. You can deny optional permissions, though some features will be unavailable.",
   "@otherDevicePermissionsBody": {
     "description": "lib/features/settings/screens/privacy_policy_screen.dart"
   },
@@ -12829,7 +12829,7 @@
   "@privacyContactBody": {
     "description": "lib/features/settings/screens/privacy_policy_screen.dart"
   },
-  "hearingSafetyTitle": "Volume lowered for your safety",
+  "hearingSafetyTitle": "Âm lượng lowered for your safety",
   "@hearingSafetyTitle": {
     "description": "lib/widgets/uac2/hearing_safety_sheet.dart"
   },
@@ -12915,7 +12915,7 @@
       }
     }
   },
-  "experimentalDsdSymptoms": "You may hear dropouts, distortion, or no sound at all. Start at a low volume before continuing.",
+  "experimentalDsdSymptoms": "You may hear dropouts, distortion, or no sound at all. Bắt đầu at a low volume before continuing.",
   "experimentalDsdOncePerResolution": "This warning appears once for {rate}. If you cancel, Flick will ask again the next time you play a {rate} track.",
   "@experimentalDsdOncePerResolution": {
     "description": "Explains the persistence scope of the experimental DSD acknowledgment.",
@@ -12926,7 +12926,7 @@
       }
     }
   },
-  "experimentalDsdCancel": "Cancel",
+  "experimentalDsdCancel": "Hủy",
   "experimentalDsdContinue": "Play anyway",
   "experimentalDsdBadge": "Experimental",
   "experimentalDsdSignalPathHint": "Playback at this resolution has not been verified on hardware yet. Tap for details.",
@@ -12947,12 +12947,12 @@
   "tvListeningStatusSection": "Status",
   "tvListeningSession": "Session",
   "tvListeningHelpSection": "Good to know",
-  "tvListeningStart": "Start listening",
-  "tvListeningStop": "Stop listening",
-  "tvListeningStarting": "Starting receiver…",
+  "tvListeningStart": "Bắt đầu listening",
+  "tvListeningStop": "Dừng listening",
+  "tvListeningStarting": "Bắt đầuing receiver…",
   "tvListeningWaiting": "Waiting for the TV relay",
   "tvListeningReceiving": "Receiving TV audio",
-  "tvListeningStopping": "Stopping…",
+  "tvListeningStopping": "Dừngping…",
   "tvListeningStopped": "Not listening",
   "tvListeningError": "TV Listening stopped with an error",
   "tvListeningWiredOutput": "Wired output",
@@ -12962,9 +12962,9 @@
   "tvListeningPairingCode": "Pairing code",
   "tvListeningNoAddress": "Connect to Wi‑Fi first",
   "tvListeningSecurityTitle": "Local and private",
-  "tvListeningSecurityHint": "Only devices on your local network can pair. Audio is not recorded or sent to the internet. The code changes every time you start.",
+  "tvListeningSecurityHint": "Only devices on your local network can pair. Âm thanh is not recorded or sent to the internet. The code changes every time you start.",
   "tvListeningLatencyTitle": "Lip sync and fidelity",
-  "tvListeningLatencyHint": "Audio is buffered for smooth playback, so video lip sync is approximate. Android may resample the output; this is not bit-perfect music playback.",
+  "tvListeningLatencyHint": "Âm thanh is buffered for smooth playback, so video lip sync is approximate. Android may resample the output; this is not bit-perfect music playback.",
   "tvListeningHowItWorks": "How to connect",
   "tvListeningHowItWorksBody": "Run the TV relay on a computer or small Linux box connected to the TV's audio output. Enter the address and pairing code in the relay, then you can lock the screen or switch apps while listening.",
   "tvListeningStats": "{seconds} s · Buffer: {buffer} ms · Underruns: {underruns}",
@@ -12989,14 +12989,14 @@
       }
     }
   },
-  "tvListeningRefresh": "Refresh",
+  "tvListeningRefresh": "Làm mới",
   "tvListeningCopy": "Copy",
   "tvListeningCopied": "Copied",
   "tvListeningStartHint": "Flick playback pauses when the receiver starts.",
   "tvListeningUnsupported": "TV Listening needs a recent Flick build on Android.",
   "tvListeningStartFailed": "Could not start TV Listening. Check the wired output and try again.",
-  "tvListeningStopAppRouter": "Stop App Router before starting TV Listening.",
-  "appRouterStopTvListening": "Stop TV Listening before starting App Router.",
+  "tvListeningStopAppRouter": "Dừng Bộ định tuyến ứng dụng before starting TV Listening.",
+  "appRouterStopTvListening": "Dừng TV Listening before starting Bộ định tuyến ứng dụng.",
   "audioAnalysisOpenInspector": "Open full-screen spectrogram",
   "spectrogramInspectorTitle": "Spectrogram inspector",
   "spectrogramInspectorSubtitle": "Decoded source file · drag to inspect",
@@ -13039,7 +13039,7 @@
   "insightBitPerfectShort": "Bit-perfect mode asks the audio path to deliver the decoded source samples without resampling, mixing or volume changes. Passing checks describe the configured path, not proof of what an external DAC receives.",
   "insightBitPerfectHow": "Flick’s path checks cover the active route, format and clock lock, payload health and transport continuity. Flick does not measure source-to-wire identity end to end, and external DAC receipt or analogue output is not established by these checks.",
   "insightBitPerfectPractice": "Use bit-perfect mode when you want the path kept simple and unprocessed, such as with an EQ bypassed and a compatible USB DAC. If a check is incomplete or a fallback is reported, the summary tells you what was observed without treating every non-bit-perfect route as a failure. DSP and volume features still have a place when you want them.",
-  "insightBitPerfectEvidence": "Standards such as USB Audio Class 2.0 define transport and clock behavior, and diagnostics can report configuration and stream health. Confirming every bit from a file to an external device would require measurement at the device itself, which Flick does not claim.",
+  "insightBitPerfectEvidence": "Standards such as USB Âm thanh Class 2.0 define transport and clock behavior, and diagnostics can report configuration and stream health. Confirming every bit from a file to an external device would require measurement at the device itself, which Flick does not claim.",
   "insightSampleRatesTitle": "Sample rates",
   "insightSampleRatesShort": "Higher sample rates capture or reproduce higher frequencies, but 44.1 kHz already covers the usual range of human hearing. A higher rate is not automatically a better-sounding file or setting.",
   "insightSampleRatesHow": "The Nyquist–Shannon theorem says a band-limited signal can be reconstructed from samples taken at more than twice its highest frequency. In practice, converters need filters near the top of the band, and moving to 96 kHz or 192 kHz gives those filters more room rather than adding audible content by itself.",
@@ -13064,7 +13064,7 @@
   "insightDacsShort": "A DAC converts digital samples to analogue, and an amplifier supplies the power your headphones need. Price is not a reliable guide to audible performance; matching the output to the headphones matters more.",
   "insightDacsHow": "DACs differ in noise, distortion, clocking and output filtering, while amplifiers differ in power, output impedance, noise and gain. With sensitive headphones, too much noise or output impedance can affect frequency response and hiss; with demanding headphones, insufficient power can limit dynamics and headroom.",
   "insightDacsPractice": "Choose enough clean power for your headphones, keep gain and volume sensible, and match levels carefully when comparing gear. A transparent source and amp are usually a good foundation. Measure or read reliable specifications rather than judging by price or appearance alone.",
-  "insightDacsEvidence": "Audio engineering standards and measurement techniques for output impedance, distortion and level are well established. Blind listening tests often find that competent devices at matched levels are difficult to distinguish; differences that remain depend on the transducer, output conditions and interaction, not price.",
+  "insightDacsEvidence": "Âm thanh engineering standards and measurement techniques for output impedance, distortion and level are well established. Blind listening tests often find that competent devices at matched levels are difficult to distinguish; differences that remain depend on the transducer, output conditions and interaction, not price.",
   "insightDsdTitle": "DSD and PCM",
   "insightDsdShort": "DSD and PCM are two ways to represent digital audio. Neither format guarantees a better-sounding result; the recording, mastering and playback chain matter more than the format label.",
   "insightDsdHow": "PCM stores measured sample values at a fixed rate and bit depth. DSD uses very high-rate 1-bit sigma-delta modulation, with quantization noise shaped toward ultrasonic frequencies. DSD64 has a lower base sample rate than many PCM releases, while higher DSD rates increase bandwidth and data size.",
@@ -13078,9 +13078,9 @@
   "listeningLab": "Listening Lab",
   "labSubtitle": "Try controlled listening experiments with music on your device and read a neutral explanation.",
   "labIntro": "Choose a song from your library and listen for a controlled difference. Flick prepares two versions at the same output rate, switches at the same sample position, and keeps the comparison neutral.",
-  "labFileA": "Version A",
-  "labFileB": "Version B",
-  "labStartSeconds": "Start time (seconds)",
+  "labFileA": "Phiên bản A",
+  "labFileB": "Phiên bản B",
+  "labStartSeconds": "Bắt đầu time (seconds)",
   "labLength": "Excerpt length",
   "labSeconds": "{seconds} seconds",
   "@labSeconds": {
@@ -13092,7 +13092,7 @@
   },
   "labPrepare": "Prepare comparison",
   "labPreparing": "Decoding and matching loudness…",
-  "labStartTest": "Start ABX test",
+  "labStartTest": "Bắt đầu ABX test",
   "labReadyTitle": "Comparison ready",
   "labReadyDetail": "Both versions are decoded at the same sample rate and use the same playback path. The louder version is turned down to match the quieter one, with no boosts applied.",
   "labChangeFiles": "Change files",
@@ -13135,7 +13135,7 @@
   "labResultNote": "This is an educational demonstration, not a hearing test. No score is saved.",
   "labTryAnother": "Try another comparison",
   "labDone": "Done",
-  "labErrorAudioBusy": "Stop casting or other audio sharing before starting Listening Lab.",
+  "labErrorAudioBusy": "Dừng casting or other audio sharing before starting Listening Lab.",
   "labErrorUnsupported": "This file isn't supported in the lab yet. Choose a standard lossless or lossy file.",
   "labErrorPrepare": "Could not prepare this comparison. Check the files and excerpt length, then try again.",
   "labErrorPlayback": "Could not start playback for this comparison.",
@@ -13146,7 +13146,7 @@
   "labChooseSong": "Choose a song",
   "labChangeSong": "Change song",
   "labPickSongTitle": "Choose from your library",
-  "labSongSearchHint": "Search songs, artists, or albums",
+  "labSongSearchHint": "Tìm kiếm songs, artists, or albums",
   "labSongSearchEmpty": "No matching songs",
   "labLibraryEmpty": "No songs in your library yet.",
   "labSongUnavailableNetwork": "Network songs aren't available offline in Listening Lab.",
@@ -13205,12 +13205,12 @@
       }
     }
   },
-  "labStartPosition": "Start position",
+  "labStartPosition": "Bắt đầu position",
   "labPreview": "Preview",
   "labPreviewA": "Play A",
   "labPreviewB": "Play B",
-  "labPreviewStop": "Stop preview",
-  "labStartPreference": "Start preference listen",
+  "labPreviewStop": "Dừng preview",
+  "labStartPreference": "Bắt đầu preference listen",
   "labPreferenceHint": "Listen to A and B as often as you like, then choose which one you prefer. There is no right answer.",
   "labPreferA": "Prefer A",
   "labPreferB": "Prefer B",
@@ -13269,16 +13269,16 @@
   "excludedFolderPathUnavailable": "Could not resolve a folder path. Try another folder.",
   "scanIssueAutomaticPermission": "Flick needs access to audio files to find music automatically. Allow audio access, then retry.",
   "batterySaver": "Battery saver",
-  "batterySaverDescription": "Reduces motion and visual effects to save battery. Audio playback and output quality are unchanged.",
+  "batterySaverDescription": "Reduces motion and visual effects to save battery. Âm thanh playback and output quality are unchanged.",
   "batterySaverActiveStatus": "Battery saver is active",
   "batterySaverInactiveStatus": "Battery saver is off",
-  "batterySaverSystemOn": "Android Battery Saver is on",
-  "batterySaverSystemOff": "Android Battery Saver is off",
+  "batterySaverSystemOn": "Android Battery Lưur is on",
+  "batterySaverSystemOff": "Android Battery Lưur is off",
   "batterySaverFollowSystem": "Follow system default",
-  "batterySaverFollowSystemDescription": "Turn on automatically when Android Battery Saver turns on",
+  "batterySaverFollowSystemDescription": "Turn on automatically when Android Battery Lưur turns on",
   "batterySaverAlwaysOn": "Always on",
   "batterySaverAlwaysOnDescription": "Use reduced effects whenever Flick is open",
   "batterySaverOff": "Off",
   "batterySaverOffDescription": "Keep all visual effects and animations",
-  "visualizerDisabledByBatterySaver": "Audio visualizer is off while battery saver is active."
+  "visualizerDisabledByBatterySaver": "Âm thanh visualizer is off while battery saver is active."
 }
